@@ -16,4 +16,4 @@ Gate ID = the user's choice, else the next gate entry in the roadmap.
    - Fail: list weak areas, propose remedial lessons before a retry (and a new gate entry), set related lessons `shaky`. Do not advance the phase.
    - Second failure of the same gate: ask whether to proceed anyway or add lessons.
 6. Add mistake patterns found, and card files for missed words (`create-anki-cards`).
-7. Change list, confirm, write, verify. After a pass, next is usually `extend-roadmap` or `learn-lesson`.
+7. The test note and card files are auto-written. The decision (State phase/flags, `gates_passed`, roadmap, mastery, mistakes) needs confirmation: show the change list, confirm, write, verify. After a pass, next is usually `extend-roadmap` or `learn-lesson`.

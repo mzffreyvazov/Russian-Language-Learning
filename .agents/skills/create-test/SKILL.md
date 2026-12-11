@@ -13,4 +13,4 @@ Options (optional): scope (`general` = everything since the last test, a list of
 4. Create `Tests/T###-<name>.md` with questions only (`kind: topic` or `general`). Keep the answer key in the conversation, not in the note.
 5. User answers in chat; grade afterwards. (If resuming in a fresh chat, re-derive the key from the questions and say so.)
 6. After grading: write results into the note including correct answers for misses; per lesson below 80% propose `mastery: shaky`; add or update mistake patterns; card file for missed words (`create-anki-cards`).
-7. Change list, confirm, write, verify.
+7. Test note and card file are auto-written. Confirm the results (scores, mastery changes, mistake patterns) before writing those, then verify.

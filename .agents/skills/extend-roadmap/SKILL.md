@@ -16,4 +16,4 @@ User wishes (optional): "I need to order food soon".
 4. Place a gate entry when appropriate (e.g. writing-unlock once writing readiness looks plausible).
 5. For each entry: ID (from Counters), name, type, a 2-4 sentence description with explicit scope (full boundaries for closed sets, or how a large set is split, e.g. cases one or two at a time), and one line on why it is next. No lesson content.
 6. Update the coarse map if the plan changed (names only).
-7. Change list (Roadmap, State next lessons and counters, Mistakes status changes), confirm, write, verify.
+7. Roadmap changes need confirmation: show a change list (Roadmap, Mistakes status changes), confirm, write, then update State next lessons and counters (auto) and verify.

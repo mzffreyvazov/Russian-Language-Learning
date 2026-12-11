@@ -42,13 +42,24 @@ Skills: `start-onboarding`, `learn-lesson`, `extend-roadmap`, `generate-reading`
 
 ## 4. Update protocol
 
-**Nothing is written without the user's confirmation.** At the end of every task:
+Writes are split into two kinds.
 
-1. Show a numbered **change list**: each file, created or edited, and what changes (exact lines for edits).
-2. Wait. The user may approve all, approve some by number, or ask for changes.
-3. Apply only what was approved. Re-read each written file and verify it against its schema in `docs/schemas.md`. Report problems.
+**Auto-write (no confirmation).** Write these as soon as the content is shown or the event happens, then say in one line what you wrote:
+- new lesson, reading and test notes; Anki card files (show their content in chat)
+- status flips (`generated` → `studied`) and the roadmap status changes that follow them
+- `00-State.md`: Last session, counters, next lessons, once the underlying results are confirmed
+- session logs
+- `## Additions` folded into a lesson (tell the user what was added)
 
-Because chats are disposable, **before a chat can end, State must be current.** After every finished task (lesson checked, reading graded, test graded, gate decided, roadmap extended), the change list must include `00-State.md` (Last session, next lessons, counters) and the roadmap. When the user signals they are done ("that's it", "bye", "stop", "see you"), run `end-session`.
+**Confirm first.** Show a numbered change list (file, created/edited, exact lines) and wait. The user may approve all, some by number, or ask for changes:
+- **Results:** check, test and reading scores, mastery changes (`solid`/`shaky`), `Mistakes.md` changes. Show the score and proposed mastery in one or two lines.
+- **Roadmap changes:** extending, reordering, splitting, adding or removing entries.
+- **Gate decisions:** phase change, unlocking writing or speaking, `gates_passed`.
+- Onboarding output (State, Roadmap).
+
+After every write, re-read the file and verify it against its schema in `docs/schemas.md`. Report problems. Never guess a score: ask.
+
+Because chats are disposable, **before a chat can end, State must be current.** After every finished task (lesson checked, reading graded, test graded, gate decided, roadmap extended), State (Last session, next lessons, counters) and the roadmap must be written, with confirmation where §4 requires it. When the user signals they are done ("that's it", "bye", "stop", "see you"), run `end-session`.
 
 | Task | Writes |
 |---|---|

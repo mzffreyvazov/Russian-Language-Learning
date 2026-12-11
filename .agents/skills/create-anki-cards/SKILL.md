@@ -52,4 +52,4 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
    стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate)	L004 familiarization
    ```
 
-7. Show the file content in chat, and include the file in the task's change list (AGENTS.md §4). Remind the user: import with File → Import in Anki. Re-importing the same file does not duplicate notes, because the first field (`Front`) is used to detect duplicates.
+7. Show the file content in chat and write the file (auto-write, AGENTS.md §4). Remind the user: import with File → Import in Anki. Re-importing the same file does not duplicate notes, because the first field (`Front`) is used to detect duplicates.

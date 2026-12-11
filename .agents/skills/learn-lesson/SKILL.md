@@ -24,18 +24,18 @@ Create the lesson content per schema 3.3:
 - **New vocabulary:** exhaustive, with gender, genitive/plural where taught, aspect pairs for verbs, stress marks.
 - Familiarization: light. Loop: link explanations to what the user is reading.
 
-Then use skill `create-anki-cards` to produce the card file. Show the lesson in chat and give the change list: create the lesson note (`status: generated`), create the card file, roadmap entry → `generated`, State if needed. Wait for confirmation, then write.
+Then use skill `create-anki-cards` to produce the card file. Show the lesson in chat, then write without asking (AGENTS.md §4): the lesson note (`status: generated`), the card file, roadmap entry → `generated`, State if needed. Report in one line.
 
 ## Stage 3: Teach
 Let the user work through it. Answer questions, give feedback on drills, explain mistakes briefly.
-- **Safety net:** gap-closing follow-ups are folded into the note under `## Additions YYYY-MM-DD` (via the change list), flagging whether the gap was in a closed set.
+- **Safety net:** gap-closing follow-ups are folded into the note under `## Additions YYYY-MM-DD` (auto-write, tell the user what was added), flagging whether the gap was in a closed set.
 - **Gap question** before the check: "Is there anything in this scope that feels missing or unexplained before we move to the check?" (for sounds: "…anything that would stop you reading or pronouncing words you'll meet next?").
-- When the user says they finished, propose `status: studied` in the next change list.
+- When the user says they finished, set `status: studied` (auto-write).
 
 ## Stage 4: Check
 1. 6-10 fresh questions (not the drills), mixed types, covering the whole lesson.
 2. Grade, give x/y, explain misses.
 3. ≥ 80% → `solid`, else `shaky`. If shaky, say what to review and whether a remedial lesson is worth adding.
 4. Note repeating errors as candidate mistake patterns (new or existing `Mistakes.md` entry).
-5. Change list: append `## Check YYYY-MM-DD` to the lesson, set `mastery`, `status: checked`, `checked_on`; move the roadmap entry to Completed; update State (grammar covered or other lessons, next lessons, mistakes, last session); update `Mistakes.md`. Confirm, write, verify.
+5. **Confirm results:** show the score, proposed mastery and mistake-pattern changes (a short change list). After approval, write: `## Check YYYY-MM-DD` in the lesson, `mastery`, `status: checked`, `checked_on`; roadmap entry → Completed; State (grammar covered or other lessons, next lessons, mistakes, last session); `Mistakes.md`. Verify.
 6. If 2 or fewer unchecked roadmap entries remain, run `extend-roadmap` next. In loop phase, follow with `generate-reading`.
