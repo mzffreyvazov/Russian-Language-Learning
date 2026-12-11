@@ -1,0 +1,40 @@
+#separator:tab
+#html:true
+#notetype:Language Vocab
+#deck:Russian
+#tags column:5
+дом, до́ма, дома́ (m)	house, home	DOM	Noun (m, inanimate); stress shifts in plural	L001 familiarization
+лес, ле́са, леса́ (m)	forest	L'ES	Noun (m, inanimate); soft л before е	L001 familiarization
+сын, сы́на, сыновья́ (m)	son	SYN	Noun (m, animate); irregular plural	L001 familiarization
+мир, ми́ра, миры́ (m)	peace; world	M'IR	Noun (m, inanimate); soft м before и	L001 familiarization
+лук, лу́ка (m)	onion	LUK	Noun (m, inanimate); uncountable (no plural)	L001 familiarization
+лю́ди, люде́й (pl)	people	L'U-d'i	Noun (plural only, animate); soft л before ю	L001 familiarization
+мэр, мэ́ра, мэ́ры (m)	mayor	MER	Noun (m, animate); hard м before э	L001 familiarization
+тётя, тёти, тёти (f)	aunt	T'O-t'a	Noun (f, animate); soft т before ё and я	L001 familiarization
+ма́ма, ма́мы, ма́мы (f)	mom	MA-ma	Noun (f, animate); hard м before а	L001 familiarization
+мя́со, мя́са (n)	meat	M'A-sa	Noun (n, inanimate); uncountable (no plural); soft м before я	L001 familiarization
+я́блоко, я́блока, я́блоки (n)	apple	YA-bla-ka	Noun (n, inanimate); word-initial я = [ya]	L001 familiarization
+ёлка, ёлки, ёлки (f)	fir tree, Christmas tree	YOL-ka	Noun (f, inanimate); word-initial ё = [yo]	L001 familiarization
+ю́мор, ю́мора (m)	humor	YU-mar	Noun (m, inanimate); uncountable (no plural); word-initial ю = [yu]	L001 familiarization
+э́то	this, this is	E-ta	Demonstrative pronoun / particle; hard vowel э (no [y] glide)	L001 familiarization
+иде́я, иде́и, иде́и (f)	idea	i-D'E-ya	Noun (f, inanimate); я after vowel е = [ya]	L001 familiarization
+центр, це́нтра, це́нтры (m)	center	TSENTR	Noun (m, inanimate); always-hard ц before е	L001 familiarization
+цирк, ци́рка, ци́рки (m)	circus	TSYRK	Noun (m, inanimate); always-hard ц makes и sound like ы	L001 familiarization
+чай, ча́я (m)	tea	CH'AY	Noun (m, inanimate); usually uncountable; always-soft ч and й	L001 familiarization
+шко́ла, шко́лы, шко́лы (f)	school	SHKO-la	Noun (f, inanimate); always-hard ш	L001 familiarization
+маши́на, маши́ны, маши́ны (f)	car	ma-SHY-na	Noun (f, inanimate); always-hard ш makes и sound like ы	L001 familiarization
+борщ, борща́, борщи́ (m)	borscht	BORSH'	Noun (m, inanimate); always-soft long щ	L001 familiarization
+вещь, ве́щи, ве́щи (f)	thing	V'ESH'	Noun (f, inanimate); ь after щ is a feminine spelling marker	L001 familiarization
+жизнь, жи́зни, жи́зни (f)	life	ZHYZN'	Noun (f, inanimate); always-hard ж makes и sound like ы; final ь softens н	L001 familiarization
+хлеб, хле́ба, хлеба́ (m)	bread	KHL'EP	Noun (m, inanimate); х = Az x; final б devoices to p	L001 familiarization
+хорошо́	good, well	kha-ra-SHO	Adverb; х = Az x; unstressed о reduces to a	L001 familiarization
+мой	my	MOY	Possessive pronoun (masculine singular); always-soft й	L001 familiarization
+мать, ма́тери, ма́тери (f)	mother	MAT'	Noun (f, animate); irregular stem in gen/pl; final ь softens т	L001 familiarization
+брат, бра́та, бра́тья (m)	brother	BRAT	Noun (m, animate); irregular plural; hard final т	L001 familiarization
+день, дня, дни (m)	day	D'EN'	Noun (m, inanimate); fleeting е; soft д and final нь	L001 familiarization
+соль, со́ли, со́ли (f)	salt	SOL'	Noun (f, inanimate); final ь softens л	L001 familiarization
+семья́, семьи́, се́мьи (f)	family	s'im'-YA	Noun (f, inanimate); separating ь adds [y] glide before я	L001 familiarization
+объе́кт, объе́кта, объе́кты (m)	object	ab-YEKT	Noun (m, inanimate); separating ъ keeps б hard and adds [y] glide before е	L001 familiarization
+и	and	i	Conjunction	L001 familiarization
+тут	here	TUT	Adverb (colloquial/everyday)	L001 familiarization
+вот	here is, there is	VOT	Pointing particle	L001 familiarization
