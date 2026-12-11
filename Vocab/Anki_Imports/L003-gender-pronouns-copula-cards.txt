@@ -1,0 +1,37 @@
+#separator:tab
+#html:true
+#notetype:Language Vocab
+#deck:Russian Language Learning::L003-gender-pronouns-copula-cards
+#tags column:5
+я	I	YA	Personal pronoun (1st sg, nominative)	L003 L003-gender-pronouns-copula familiarization
+ты	you (singular, informal)	TY	Personal pronoun (2nd sg informal, nominative; like Az sən)	L003 L003-gender-pronouns-copula familiarization
+он	he; it (masculine)	ON	Personal pronoun (3rd sg masculine, nominative)	L003 L003-gender-pronouns-copula familiarization
+она́	she; it (feminine)	a-NA	Personal pronoun (3rd sg feminine, nominative) | Unstressed о reduces to a	L003 L003-gender-pronouns-copula familiarization
+оно́	it (neuter)	a-NO	Personal pronoun (3rd sg neuter, nominative) | Unstressed о reduces to a	L003 L003-gender-pronouns-copula familiarization
+мы	we	MY	Personal pronoun (1st pl, nominative)	L003 L003-gender-pronouns-copula familiarization
+вы	you (plural / formal singular)	VY	Personal pronoun (2nd pl / formal sg, nominative; like Az siz)	L003 L003-gender-pronouns-copula familiarization
+они́	they	a-N'I	Personal pronoun (3rd pl, all genders, nominative) | Unstressed о reduces to a	L003 L003-gender-pronouns-copula familiarization
+стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate) | Forms: nom.sg стол, gen.sg стола́, nom.pl столы́ | Hard consonant → m	L003 L003-gender-pronouns-copula familiarization
+врач, врача́, врачи́ (m)	doctor	VRACH'	Noun (m, animate) | Forms: nom.sg врач, gen.sg врача́, nom.pl врачи́ | Used for both male and female doctors	L003 L003-gender-pronouns-copula familiarization
+студе́нт, студе́нта, студе́нты (m)	student (male)	stu-D'ENT	Noun (m, animate) | Forms: nom.sg студе́нт, gen.sg студе́нта, nom.pl студе́нты | Female pair: студе́нтка	L003 L003-gender-pronouns-copula familiarization
+музе́й, музе́я, музе́и (m)	museum	mu-Z'EY	Noun (m, inanimate) | Forms: nom.sg музе́й, gen.sg музе́я, nom.pl музе́и | Ending -й → m	L003 L003-gender-pronouns-copula familiarization
+учи́тель, учи́теля, учителя́ (m)	teacher	u-CH'I-t'il'	Noun (m, animate) | Forms: nom.sg учи́тель, gen.sg учи́теля, nom.pl учителя́ | Ending -тель → m	L003 L003-gender-pronouns-copula familiarization
+слова́рь, словаря́, словари́ (m)	dictionary	sla-VAR'	Noun (m, inanimate) | Forms: nom.sg слова́рь, gen.sg словаря́, nom.pl словари́ | Ending -арь → m	L003 L003-gender-pronouns-copula familiarization
+па́па, па́пы, па́пы (m)	dad	PA-pa	Noun (m, animate) | Forms: nom.sg па́па, gen.sg па́пы, nom.pl па́пы | Natural gender (-а but masculine!)	L003 L003-gender-pronouns-copula familiarization
+дя́дя, дя́ди, дя́ди (m)	uncle	D'A-d'a	Noun (m, animate) | Forms: nom.sg дя́дя, gen.sg дя́ди, nom.pl дя́ди | Natural gender (-я but masculine!)	L003 L003-gender-pronouns-copula familiarization
+мужчи́на, мужчи́ны, мужчи́ны (m)	man	mu-SH'I-na	Noun (m, animate) | Forms: nom.sg мужчи́на, gen.sg мужчи́ны, nom.pl мужчи́ны | Natural gender (-а but masculine!); жч pronounced щ	L003 L003-gender-pronouns-copula familiarization
+кни́га, кни́ги, кни́ги (f)	book	KN'I-ga	Noun (f, inanimate) | Forms: nom.sg кни́га, gen.sg кни́ги, nom.pl кни́ги | Ending -а → f	L003 L003-gender-pronouns-copula familiarization
+ко́мната, ко́мнаты, ко́мнаты (f)	room	KOM-na-ta	Noun (f, inanimate) | Forms: nom.sg ко́мната, gen.sg ко́мнаты, nom.pl ко́мнаты | Ending -а → f	L003 L003-gender-pronouns-copula familiarization
+сестра́, сестры́, сёстры (f)	sister	s'is-TRA	Noun (f, animate) | Forms: nom.sg сестра́, gen.sg сестры́, nom.pl сёстры | Mobile stress; ё in plural	L003 L003-gender-pronouns-copula familiarization
+студе́нтка, студе́нтки, студе́нтки (f)	student (female)	stu-D'ENT-ka	Noun (f, animate) | Forms: nom.sg студе́нтка, gen.sg студе́нтки, nom.pl студе́нтки | Male pair: студе́нт	L003 L003-gender-pronouns-copula familiarization
+неде́ля, неде́ли, неде́ли (f)	week	n'i-D'E-l'a	Noun (f, inanimate) | Forms: nom.sg неде́ля, gen.sg неде́ли, nom.pl неде́ли | Ending -я → f	L003 L003-gender-pronouns-copula familiarization
+Росси́я, Росси́и (f)	Russia	ra-S'I-ya	Noun (f, inanimate) | Forms: nom.sg Росси́я, gen.sg Росси́и (proper noun, no plural) | Ending -ия → f	L003 L003-gender-pronouns-copula familiarization
+дверь, две́ри, две́ри (f)	door	DV'ER'	Noun (f, inanimate) | Forms: nom.sg дверь, gen.sg две́ри, nom.pl две́ри | Feminine -ь noun (memorize gender)	L003 L003-gender-pronouns-copula familiarization
+ночь, но́чи, но́чи (f)	night	NOCH'	Noun (f, inanimate) | Forms: nom.sg ночь, gen.sg но́чи, nom.pl но́чи | Sibilant (ж/ш/ч/щ) + ь → always f	L003 L003-gender-pronouns-copula familiarization
+но́вость, но́вости, но́вости (f)	news, piece of news	NO-vas't'	Noun (f, inanimate) | Forms: nom.sg но́вость, gen.sg но́вости, nom.pl но́вости | Ending -ость → always f	L003 L003-gender-pronouns-copula familiarization
+письмо́, письма́, пи́сьма (n)	letter	p'is'-MO	Noun (n, inanimate) | Forms: nom.sg письмо́, gen.sg письма́, nom.pl пи́сьма | Ending -о → n; mobile stress in plural	L003 L003-gender-pronouns-copula familiarization
+мо́ре, мо́ря, моря́ (n)	sea	MO-r'e	Noun (n, inanimate) | Forms: nom.sg мо́ре, gen.sg мо́ря, nom.pl моря́ | Ending -е → n; stress shifts in plural	L003 L003-gender-pronouns-copula familiarization
+зда́ние, зда́ния, зда́ния (n)	building	ZDA-n'i-ye	Noun (n, inanimate) | Forms: nom.sg зда́ние, gen.sg зда́ния, nom.pl зда́ния | Ending -ие → n	L003 L003-gender-pronouns-copula familiarization
+вре́мя, вре́мени, времена́ (n)	time	VR'E-m'a	Noun (n, inanimate) | Forms: nom.sg вре́мя, gen.sg вре́мени, nom.pl времена́ | Ending -мя → n (irregular stem -ен-)	L003 L003-gender-pronouns-copula familiarization
+и́мя, и́мени, имена́ (n)	first name	I-m'a	Noun (n, inanimate) | Forms: nom.sg и́мя, gen.sg и́мени, nom.pl имена́ | Ending -мя → n (irregular stem -ен-)	L003 L003-gender-pronouns-copula familiarization
+метро́ (n)	metro, subway	m'i-TRO	Noun (n, inanimate) | Forms: indeclinable (always метро́) | Indeclinable inanimate loanword → n	L003 L003-gender-pronouns-copula familiarization

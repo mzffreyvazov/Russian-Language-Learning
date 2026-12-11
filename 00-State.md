@@ -20,20 +20,20 @@ last_updated: 2026-12-11
 
 ## Other lessons completed
 - L001 Cyrillic Audit & Hard/Soft System
+- L002 Stress, Vowel Reduction & Voicing
 
 ## Next lessons
-1. L002 Stress, Vowel Reduction & Voicing (skill)
-2. L003 Noun Gender, Personal Pronouns & Zero-Copula (grammar)
-3. L004 Core Words 1: People, Places & Adjective Agreement (topic)
-4. L005 Basic Sentence Shape: Negation, Questions & Connectors (grammar)
+1. L003 Noun Gender, Personal Pronouns & Zero-Copula (grammar)
+2. L004 Core Words 1: People, Places & Adjective Agreement (topic)
+3. L005 Basic Sentence Shape: Negation, Questions & Connectors (grammar)
 
 ## Recurring mistakes
 - none
 
 ## Last session
 - date: 2026-12-11
-- summary: Completed L001 (Cyrillic Audit & Hard/Soft System); check Q1–7 skipped by user (self-assessed comfortable, Q8 meanings 4/4, mastery left unrated to verify in G001). Added тут vs. вот distinction to L001 and updated Anki card naming/tagging convention to include lesson slugs.
-- next: Start L002 Stress, Vowel Reduction & Voicing.
+- summary: Completed L001 (Cyrillic Audit & Hard/Soft System) and L002 (Stress, Vowel Reduction & Voicing); both checks skipped by user (mastery left unrated to verify in G001). Updated Anki card conventions (lesson-slug filenames, lesson tags, explicit form labels in Note, subdeck naming). Started L003.
+- next: Study and check L003 Noun Gender, Personal Pronouns & Zero-Copula.
 
 ## Counters
 - next_lesson: L006

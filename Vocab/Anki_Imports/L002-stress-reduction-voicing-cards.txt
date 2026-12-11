@@ -1,0 +1,29 @@
+#separator:tab
+#html:true
+#notetype:Language Vocab
+#deck:Russian Language Learning::L002-stress-reduction-voicing-cards
+#tags column:5
+за́мок, за́мка, за́мки (m)	castle	ZA-mak	Noun (m, inanimate) | Forms: nom.sg за́мок, gen.sg за́мка, nom.pl за́мки | First-syllable stress; contrast with замо́к (lock)	L002 L002-stress-reduction-voicing familiarization
+замо́к, замка́, замки́ (m)	lock	za-MOK	Noun (m, inanimate) | Forms: nom.sg замо́к, gen.sg замка́, nom.pl замки́ | Final stress; contrast with за́мок (castle)	L002 L002-stress-reduction-voicing familiarization
+вода́, воды́, во́ды (f)	water	va-DA	Noun (f, inanimate) | Forms: nom.sg вода́, gen.sg воды́, nom.pl во́ды | Unstressed о reduces to a; mobile stress in plural	L002 L002-stress-reduction-voicing familiarization
+молоко́, молока́ (n)	milk	ma-la-KO	Noun (n, inanimate) | Forms: nom.sg молоко́, gen.sg молока́ (uncountable, no plural) | Both unstressed о reduce to a	L002 L002-stress-reduction-voicing familiarization
+окно́, окна́, о́кна (n)	window	ak-NO	Noun (n, inanimate) | Forms: nom.sg окно́, gen.sg окна́, nom.pl о́кна | Unstressed о reduces to a; mobile stress in plural	L002 L002-stress-reduction-voicing familiarization
+язы́к, языка́, языки́ (m)	language; tongue	yi-ZYK	Noun (m, inanimate) | Forms: nom.sg язы́к, gen.sg языка́, nom.pl языки́ | Unstressed я reduces toward yi	L002 L002-stress-reduction-voicing familiarization
+телефо́н, телефо́на, телефо́ны (m)	telephone	t'i-l'i-FON	Noun (m, inanimate) | Forms: nom.sg телефо́н, gen.sg телефо́на, nom.pl телефо́ны | Unstressed е reduces to i	L002 L002-stress-reduction-voicing familiarization
+жена́, жены́, жёны (f)	wife	zhy-NA	Noun (f, animate) | Forms: nom.sg жена́, gen.sg жены́, nom.pl жёны | Unstressed е after always-hard ж sounds like ы; ё in plural is stressed	L002 L002-stress-reduction-voicing familiarization
+о́стров, о́строва, острова́ (m)	island	OS-traf	Noun (m, inanimate) | Forms: nom.sg о́стров, gen.sg о́строва, nom.pl острова́ | Final в devoices to f; stress shifts in plural	L002 L002-stress-reduction-voicing familiarization
+друг, дру́га, друзья́ (m)	friend	DRUK	Noun (m, animate) | Forms: nom.sg друг, gen.sg дру́га, nom.pl друзья́ | Final г devoices to k; irregular plural	L002 L002-stress-reduction-voicing familiarization
+го́род, го́рода, города́ (m)	city	GO-rat	Noun (m, inanimate) | Forms: nom.sg го́род, gen.sg го́рода, nom.pl города́ | Final д devoices to t; unstressed о reduces to a; stress shifts in plural	L002 L002-stress-reduction-voicing familiarization
+муж, му́жа, мужья́ (m)	husband	MUSH	Noun (m, animate) | Forms: nom.sg муж, gen.sg му́жа, nom.pl мужья́ | Final ж devoices to sh; irregular plural	L002 L002-stress-reduction-voicing familiarization
+глаз, гла́за, глаза́ (m)	eye	GLAS	Noun (m, inanimate) | Forms: nom.sg глаз, gen.sg гла́за, nom.pl глаза́ | Final з devoices to s; stress shifts in plural	L002 L002-stress-reduction-voicing familiarization
+авто́бус, авто́буса, авто́бусы (m)	bus	af-TO-bus	Noun (m, inanimate) | Forms: nom.sg авто́бус, gen.sg авто́буса, nom.pl авто́бусы | Regressive devoicing: вт → фт	L002 L002-stress-reduction-voicing familiarization
+ло́жка, ло́жки, ло́жки (f)	spoon	LOSH-ka	Noun (f, inanimate) | Forms: nom.sg ло́жка, gen.sg ло́жки, nom.pl ло́жки | Regressive devoicing: жк → шк	L002 L002-stress-reduction-voicing familiarization
+футбо́л, футбо́ла (m)	football, soccer	fud-BOL	Noun (m, inanimate) | Forms: nom.sg футбо́л, gen.sg футбо́ла (uncountable, no plural) | Regressive voicing: тб → дб	L002 L002-stress-reduction-voicing familiarization
+вокза́л, вокза́ла, вокза́лы (m)	train station	vag-ZAL	Noun (m, inanimate) | Forms: nom.sg вокза́л, gen.sg вокза́ла, nom.pl вокза́лы | Regressive voicing: кз → гз; unstressed о reduces to a	L002 L002-stress-reduction-voicing familiarization
+свет, све́та (m)	light	SV'ET	Noun (m, inanimate) | Forms: nom.sg свет, gen.sg све́та (uncountable, no plural) | в does NOT voice preceding с	L002 L002-stress-reduction-voicing familiarization
+сло́во, сло́ва, слова́ (n)	word	SLO-va	Noun (n, inanimate) | Forms: nom.sg сло́во, gen.sg сло́ва, nom.pl слова́ | Sonorant л does NOT voice preceding с; stress shifts in plural	L002 L002-stress-reduction-voicing familiarization
+сего́дня	today	s'i-VOD-n'a	Adverb | Spelling -ого- pronounced -ово-; unstressed е reduces to i	L002 L002-stress-reduction-voicing familiarization
+ничего́	nothing; it's okay, not bad	n'i-ch'i-VO	Pronoun / adverb | Ending -его pronounced -ево; unstressed е reduces to i	L002 L002-stress-reduction-voicing familiarization
+что	what; that	SHTO	Pronoun / conjunction | чт pronounced шт	L002 L002-stress-reduction-voicing familiarization
+со́лнце, со́лнца (n)	sun	SON-tse	Noun (n, inanimate) | Forms: nom.sg со́лнце, gen.sg со́лнца (usually singular) | Silent л in лнц cluster	L002 L002-stress-reduction-voicing familiarization
+в	in, into, to	v / f	Preposition | Devoices to f before voiceless consonants (в центр), stays v before voiced/vowels (в дом)	L002 L002-stress-reduction-voicing familiarization

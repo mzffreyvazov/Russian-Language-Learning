@@ -16,7 +16,7 @@ Create a note type named **`Language Vocab`** with these fields, in this order:
 3. `Pronunciation`
 4. `Note`
 
-Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`, and `Note` on the back side. Target decks (here `Russian`) are created automatically on import.
+Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`, and `Note` on the back side. Target decks (`Russian Language Learning::<file-name-without-ext>`) are created automatically on import.
 
 ## Instructions for the agent
 
@@ -44,7 +44,7 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
 #separator:tab
 #html:true
 #notetype:Language Vocab
-#deck:Russian
+#deck:Russian Language Learning::<source-id>-<short-slug>-cards
 #tags column:5
 ```
 

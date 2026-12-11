@@ -1,7 +1,7 @@
 #separator:tab
 #html:true
 #notetype:Language Vocab
-#deck:Russian
+#deck:Russian Language Learning::L001-cyrillic-hard-soft-cards
 #tags column:5
 дом, до́ма, дома́ (m)	house, home	DOM	Noun (m, inanimate) | Forms: nom.sg дом, gen.sg до́ма, nom.pl дома́ | Stress shifts in plural	L001 L001-cyrillic-hard-soft familiarization
 лес, ле́са, леса́ (m)	forest	L'ES	Noun (m, inanimate) | Forms: nom.sg лес, gen.sg ле́са, nom.pl леса́ | Soft л before е	L001 L001-cyrillic-hard-soft familiarization

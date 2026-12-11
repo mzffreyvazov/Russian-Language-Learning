@@ -5,14 +5,9 @@ last_updated: 2026-12-11
 # Roadmap
 
 ## Next lessons
-### L002 — Stress, Vowel Reduction & Voicing
-- type: skill
-- status: planned
-- description: Complete closed-set rules for Russian stress (ё always stressed, unpredictable/mobile stress), vowel reduction (unstressed о/а and е/я), and consonant voicing/devoicing across all 6 voiced/voiceless pairs (б/п, в/ф, г/к, д/т, ж/ш, з/с, word-final devoicing, and regressive assimilation), plus common spelling-vs-sound patterns (-ого/-его → -ово/-ево). Placed second to complete the phonetic rule set needed for listening comprehension and the familiarization gate.
-
 ### L003 — Noun Gender, Personal Pronouns & Zero-Copula
 - type: grammar
-- status: planned
+- status: generated
 - description: Complete closed set of Russian grammatical genders (masculine, feminine, neuter — all ending rules plus -ь and natural-gender patterns), complete closed set of nominative personal pronouns (я, ты, он, она́, оно́, мы, вы, они́), and basic э́то / zero-copula ("X is Y") sentences, paired with ~30 core high-frequency nouns. Placed next because grammatical gender does not exist in Azerbaijani/Turkish and underpins every Russian adjective, pronoun, and case ending.
 
 ### L004 — Core Words 1: People, Places & Adjective Agreement
@@ -27,6 +22,7 @@ last_updated: 2026-12-11
 
 ## Completed
 - L001 Cyrillic Audit & Hard/Soft System (2026-12-11)
+- L002 Stress, Vowel Reduction & Voicing (2026-12-11)
 
 ## Coarse map
 - Core Words 2: High-Frequency Verbs & Present-Tense Subject Recognition
