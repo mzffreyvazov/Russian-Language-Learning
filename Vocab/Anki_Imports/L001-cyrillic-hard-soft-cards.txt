@@ -3,38 +3,38 @@
 #notetype:Language Vocab
 #deck:Russian
 #tags column:5
-дом, до́ма, дома́ (m)	house, home	DOM	Noun (m, inanimate); stress shifts in plural	L001 L001-cyrillic-hard-soft familiarization
-лес, ле́са, леса́ (m)	forest	L'ES	Noun (m, inanimate); soft л before е	L001 L001-cyrillic-hard-soft familiarization
-сын, сы́на, сыновья́ (m)	son	SYN	Noun (m, animate); irregular plural	L001 L001-cyrillic-hard-soft familiarization
-мир, ми́ра, миры́ (m)	peace; world	M'IR	Noun (m, inanimate); soft м before и	L001 L001-cyrillic-hard-soft familiarization
-лук, лу́ка (m)	onion	LUK	Noun (m, inanimate); uncountable (no plural)	L001 L001-cyrillic-hard-soft familiarization
-лю́ди, люде́й (pl)	people	L'U-d'i	Noun (plural only, animate); soft л before ю	L001 L001-cyrillic-hard-soft familiarization
-мэр, мэ́ра, мэ́ры (m)	mayor	MER	Noun (m, animate); hard м before э	L001 L001-cyrillic-hard-soft familiarization
-тётя, тёти, тёти (f)	aunt	T'O-t'a	Noun (f, animate); soft т before ё and я	L001 L001-cyrillic-hard-soft familiarization
-ма́ма, ма́мы, ма́мы (f)	mom	MA-ma	Noun (f, animate); hard м before а	L001 L001-cyrillic-hard-soft familiarization
-мя́со, мя́са (n)	meat	M'A-sa	Noun (n, inanimate); uncountable (no plural); soft м before я	L001 L001-cyrillic-hard-soft familiarization
-я́блоко, я́блока, я́блоки (n)	apple	YA-bla-ka	Noun (n, inanimate); word-initial я = [ya]	L001 L001-cyrillic-hard-soft familiarization
-ёлка, ёлки, ёлки (f)	fir tree, Christmas tree	YOL-ka	Noun (f, inanimate); word-initial ё = [yo]	L001 L001-cyrillic-hard-soft familiarization
-ю́мор, ю́мора (m)	humor	YU-mar	Noun (m, inanimate); uncountable (no plural); word-initial ю = [yu]	L001 L001-cyrillic-hard-soft familiarization
-э́то	this, this is	E-ta	Demonstrative pronoun / particle; hard vowel э (no [y] glide)	L001 L001-cyrillic-hard-soft familiarization
-иде́я, иде́и, иде́и (f)	idea	i-D'E-ya	Noun (f, inanimate); я after vowel е = [ya]	L001 L001-cyrillic-hard-soft familiarization
-центр, це́нтра, це́нтры (m)	center	TSENTR	Noun (m, inanimate); always-hard ц before е	L001 L001-cyrillic-hard-soft familiarization
-цирк, ци́рка, ци́рки (m)	circus	TSYRK	Noun (m, inanimate); always-hard ц makes и sound like ы	L001 L001-cyrillic-hard-soft familiarization
-чай, ча́я (m)	tea	CH'AY	Noun (m, inanimate); usually uncountable; always-soft ч and й	L001 L001-cyrillic-hard-soft familiarization
-шко́ла, шко́лы, шко́лы (f)	school	SHKO-la	Noun (f, inanimate); always-hard ш	L001 L001-cyrillic-hard-soft familiarization
-маши́на, маши́ны, маши́ны (f)	car	ma-SHY-na	Noun (f, inanimate); always-hard ш makes и sound like ы	L001 L001-cyrillic-hard-soft familiarization
-борщ, борща́, борщи́ (m)	borscht	BORSH'	Noun (m, inanimate); always-soft long щ	L001 L001-cyrillic-hard-soft familiarization
-вещь, ве́щи, ве́щи (f)	thing	V'ESH'	Noun (f, inanimate); ь after щ is a feminine spelling marker	L001 L001-cyrillic-hard-soft familiarization
-жизнь, жи́зни, жи́зни (f)	life	ZHYZN'	Noun (f, inanimate); always-hard ж makes и sound like ы; final ь softens н	L001 L001-cyrillic-hard-soft familiarization
-хлеб, хле́ба, хлеба́ (m)	bread	KHL'EP	Noun (m, inanimate); х = Az x; final б devoices to p	L001 L001-cyrillic-hard-soft familiarization
-хорошо́	good, well	kha-ra-SHO	Adverb; х = Az x; unstressed о reduces to a	L001 L001-cyrillic-hard-soft familiarization
-мой	my	MOY	Possessive pronoun (masculine singular); always-soft й	L001 L001-cyrillic-hard-soft familiarization
-мать, ма́тери, ма́тери (f)	mother	MAT'	Noun (f, animate); irregular stem in gen/pl; final ь softens т	L001 L001-cyrillic-hard-soft familiarization
-брат, бра́та, бра́тья (m)	brother	BRAT	Noun (m, animate); irregular plural; hard final т	L001 L001-cyrillic-hard-soft familiarization
-день, дня, дни (m)	day	D'EN'	Noun (m, inanimate); fleeting е; soft д and final нь	L001 L001-cyrillic-hard-soft familiarization
-соль, со́ли, со́ли (f)	salt	SOL'	Noun (f, inanimate); final ь softens л	L001 L001-cyrillic-hard-soft familiarization
-семья́, семьи́, се́мьи (f)	family	s'im'-YA	Noun (f, inanimate); separating ь adds [y] glide before я	L001 L001-cyrillic-hard-soft familiarization
-объе́кт, объе́кта, объе́кты (m)	object	ab-YEKT	Noun (m, inanimate); separating ъ keeps б hard and adds [y] glide before е	L001 L001-cyrillic-hard-soft familiarization
+дом, до́ма, дома́ (m)	house, home	DOM	Noun (m, inanimate) | Forms: nom.sg дом, gen.sg до́ма, nom.pl дома́ | Stress shifts in plural	L001 L001-cyrillic-hard-soft familiarization
+лес, ле́са, леса́ (m)	forest	L'ES	Noun (m, inanimate) | Forms: nom.sg лес, gen.sg ле́са, nom.pl леса́ | Soft л before е	L001 L001-cyrillic-hard-soft familiarization
+сын, сы́на, сыновья́ (m)	son	SYN	Noun (m, animate) | Forms: nom.sg сын, gen.sg сы́на, nom.pl сыновья́ | Irregular plural	L001 L001-cyrillic-hard-soft familiarization
+мир, ми́ра, миры́ (m)	peace; world	M'IR	Noun (m, inanimate) | Forms: nom.sg мир, gen.sg ми́ра, nom.pl миры́ | Soft м before и	L001 L001-cyrillic-hard-soft familiarization
+лук, лу́ка (m)	onion	LUK	Noun (m, inanimate) | Forms: nom.sg лук, gen.sg лу́ка (uncountable, no plural)	L001 L001-cyrillic-hard-soft familiarization
+лю́ди, люде́й (pl)	people	L'U-d'i	Noun (plural only, animate) | Forms: nom.pl лю́ди, gen.pl люде́й (no singular) | Soft л before ю	L001 L001-cyrillic-hard-soft familiarization
+мэр, мэ́ра, мэ́ры (m)	mayor	MER	Noun (m, animate) | Forms: nom.sg мэр, gen.sg мэ́ра, nom.pl мэ́ры | Hard м before э	L001 L001-cyrillic-hard-soft familiarization
+тётя, тёти, тёти (f)	aunt	T'O-t'a	Noun (f, animate) | Forms: nom.sg тётя, gen.sg тёти, nom.pl тёти | Soft т before ё and я	L001 L001-cyrillic-hard-soft familiarization
+ма́ма, ма́мы, ма́мы (f)	mom	MA-ma	Noun (f, animate) | Forms: nom.sg ма́ма, gen.sg ма́мы, nom.pl ма́мы | Hard м before а	L001 L001-cyrillic-hard-soft familiarization
+мя́со, мя́са (n)	meat	M'A-sa	Noun (n, inanimate) | Forms: nom.sg мя́со, gen.sg мя́са (uncountable, no plural) | Soft м before я	L001 L001-cyrillic-hard-soft familiarization
+я́блоко, я́блока, я́блоки (n)	apple	YA-bla-ka	Noun (n, inanimate) | Forms: nom.sg я́блоко, gen.sg я́блока, nom.pl я́блоки | Word-initial я = [ya]	L001 L001-cyrillic-hard-soft familiarization
+ёлка, ёлки, ёлки (f)	fir tree, Christmas tree	YOL-ka	Noun (f, inanimate) | Forms: nom.sg ёлка, gen.sg ёлки, nom.pl ёлки | Word-initial ё = [yo]	L001 L001-cyrillic-hard-soft familiarization
+ю́мор, ю́мора (m)	humor	YU-mar	Noun (m, inanimate) | Forms: nom.sg ю́мор, gen.sg ю́мора (uncountable, no plural) | Word-initial ю = [yu]	L001 L001-cyrillic-hard-soft familiarization
+э́то	this, this is	E-ta	Demonstrative pronoun / particle | Hard vowel э (no [y] glide)	L001 L001-cyrillic-hard-soft familiarization
+иде́я, иде́и, иде́и (f)	idea	i-D'E-ya	Noun (f, inanimate) | Forms: nom.sg иде́я, gen.sg иде́и, nom.pl иде́и | я after vowel е = [ya]	L001 L001-cyrillic-hard-soft familiarization
+центр, це́нтра, це́нтры (m)	center	TSENTR	Noun (m, inanimate) | Forms: nom.sg центр, gen.sg це́нтра, nom.pl це́нтры | Always-hard ц before е	L001 L001-cyrillic-hard-soft familiarization
+цирк, ци́рка, ци́рки (m)	circus	TSYRK	Noun (m, inanimate) | Forms: nom.sg цирк, gen.sg ци́рка, nom.pl ци́рки | Always-hard ц makes и sound like ы	L001 L001-cyrillic-hard-soft familiarization
+чай, ча́я (m)	tea	CH'AY	Noun (m, inanimate) | Forms: nom.sg чай, gen.sg ча́я (usually uncountable, no plural) | Always-soft ч and й	L001 L001-cyrillic-hard-soft familiarization
+шко́ла, шко́лы, шко́лы (f)	school	SHKO-la	Noun (f, inanimate) | Forms: nom.sg шко́ла, gen.sg шко́лы, nom.pl шко́лы | Always-hard ш	L001 L001-cyrillic-hard-soft familiarization
+маши́на, маши́ны, маши́ны (f)	car	ma-SHY-na	Noun (f, inanimate) | Forms: nom.sg маши́на, gen.sg маши́ны, nom.pl маши́ны | Always-hard ш makes и sound like ы	L001 L001-cyrillic-hard-soft familiarization
+борщ, борща́, борщи́ (m)	borscht	BORSH'	Noun (m, inanimate) | Forms: nom.sg борщ, gen.sg борща́, nom.pl борщи́ | Always-soft long щ	L001 L001-cyrillic-hard-soft familiarization
+вещь, ве́щи, ве́щи (f)	thing	V'ESH'	Noun (f, inanimate) | Forms: nom.sg вещь, gen.sg ве́щи, nom.pl ве́щи | ь after щ is a feminine spelling marker	L001 L001-cyrillic-hard-soft familiarization
+жизнь, жи́зни, жи́зни (f)	life	ZHYZN'	Noun (f, inanimate) | Forms: nom.sg жизнь, gen.sg жи́зни, nom.pl жи́зни | Always-hard ж makes и sound like ы; final ь softens н	L001 L001-cyrillic-hard-soft familiarization
+хлеб, хле́ба, хлеба́ (m)	bread	KHL'EP	Noun (m, inanimate) | Forms: nom.sg хлеб, gen.sg хле́ба, nom.pl хлеба́ | х = Az x; final б devoices to p	L001 L001-cyrillic-hard-soft familiarization
+хорошо́	good, well	kha-ra-SHO	Adverb | х = Az x; unstressed о reduces to a	L001 L001-cyrillic-hard-soft familiarization
+мой	my	MOY	Possessive pronoun (masculine singular) | Always-soft й	L001 L001-cyrillic-hard-soft familiarization
+мать, ма́тери, ма́тери (f)	mother	MAT'	Noun (f, animate) | Forms: nom.sg мать, gen.sg ма́тери, nom.pl ма́тери | Irregular stem in gen/pl; final ь softens т	L001 L001-cyrillic-hard-soft familiarization
+брат, бра́та, бра́тья (m)	brother	BRAT	Noun (m, animate) | Forms: nom.sg брат, gen.sg бра́та, nom.pl бра́тья | Irregular plural; hard final т	L001 L001-cyrillic-hard-soft familiarization
+день, дня, дни (m)	day	D'EN'	Noun (m, inanimate) | Forms: nom.sg день, gen.sg дня, nom.pl дни | Fleeting е; soft д and final нь	L001 L001-cyrillic-hard-soft familiarization
+соль, со́ли, со́ли (f)	salt	SOL'	Noun (f, inanimate) | Forms: nom.sg соль, gen.sg со́ли, nom.pl со́ли | Final ь softens л	L001 L001-cyrillic-hard-soft familiarization
+семья́, семьи́, се́мьи (f)	family	s'im'-YA	Noun (f, inanimate) | Forms: nom.sg семья́, gen.sg семьи́, nom.pl се́мьи | Separating ь adds [y] glide before я	L001 L001-cyrillic-hard-soft familiarization
+объе́кт, объе́кта, объе́кты (m)	object	ab-YEKT	Noun (m, inanimate) | Forms: nom.sg объе́кт, gen.sg объе́кта, nom.pl объе́кты | Separating ъ keeps б hard and adds [y] glide before е	L001 L001-cyrillic-hard-soft familiarization
 и	and	i	Conjunction	L001 L001-cyrillic-hard-soft familiarization
-тут	here	TUT	Adverb (colloquial/everyday)	L001 L001-cyrillic-hard-soft familiarization
-вот	here is, there is	VOT	Pointing particle	L001 L001-cyrillic-hard-soft familiarization
+тут	here	TUT	Adverb (location, colloquial/everyday; like Az burada)	L001 L001-cyrillic-hard-soft familiarization
+вот	here is, there is	VOT	Pointing/presenting particle (like Az budur)	L001 L001-cyrillic-hard-soft familiarization

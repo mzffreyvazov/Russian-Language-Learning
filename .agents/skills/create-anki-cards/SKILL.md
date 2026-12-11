@@ -31,7 +31,12 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
      - Useful chunks and fixed expressions are allowed.
    - **`Meaning`:** Clear and concise English translation.
    - **`Pronunciation`:** Latin transliteration with the stressed syllable in CAPS, written as actually pronounced, i.e. with vowel reduction (e.g. `malaKO` for молоко́, `STOL`). Can be left empty if obvious.
-   - **`Note`:** Part of speech, grammar hints, irregular forms, root words, or short usage context (e.g. `Noun (m, inanimate)`, `Verb (imperfective; perfective: сде́лать)`, `Noun (plural only)`, `Stress shifts in plural`). Leave empty if not needed.
+   - **`Note`:** Part of speech, explicit breakdown of every form shown in `Front`, and short grammar/phonetic/usage hints:
+     - For nouns with 3 forms: `Noun (m, inanimate) | Forms: nom.sg стол, gen.sg стола́, nom.pl столы́ | <extra hints>`
+     - For uncountable nouns (2 forms): `Noun (m, inanimate) | Forms: nom.sg лук, gen.sg лу́ка (uncountable, no plural) | <extra hints>`
+     - For plural-only nouns (2 forms): `Noun (plural only, animate) | Forms: nom.pl лю́ди, gen.pl люде́й (no singular) | <extra hints>`
+     - For verbs: `Verb | Forms: impf де́лать, pf сде́лать | <extra hints>` (or note if only one aspect is taught so far).
+     - For other parts of speech: `<POS> | <extra hints>`.
 3. Write one file per source: `Vocab/Anki_Imports/<source-id>-<short-slug>-cards.txt` (e.g. `Vocab/Anki_Imports/L004-core-words-1-cards.txt`), using a short, hyphenated lowercase slug of the lesson/reading/test name.
 4. Format: UTF-8, **tab-separated**, one note per line, no tabs or line breaks inside fields. Start with these header lines:
 
@@ -49,7 +54,7 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
 
    Russian:
    ```
-   стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate)	L004 L004-core-words-1 familiarization
+   стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate) | Forms: nom.sg стол, gen.sg стола́, nom.pl столы́	L004 L004-core-words-1 familiarization
    ```
 
 7. Show the file content in chat and write the file (auto-write, AGENTS.md §4). Remind the user: import with File → Import in Anki. Re-importing the same file does not duplicate notes, because the first field (`Front`) is used to detect duplicates.

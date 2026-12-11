@@ -5,11 +5,6 @@ last_updated: 2026-12-11
 # Roadmap
 
 ## Next lessons
-### L001 — Cyrillic Audit & Hard/Soft System
-- type: skill
-- status: studied
-- description: Full audit of all 33 Russian letters (complete closed set, including ъ, ь, й, ё), sharpening tricky contrasts (ц vs. ч, щ vs. ш, ы, х, ж). Covers the complete 10-vowel hard/soft pairs (а/я, о/ё, у/ю, ы/и, э/е), the full consonant hard/soft inventory (15 paired consonants, always-hard ж, ш, ц, always-soft ч, щ, й), and the exact roles of ь and ъ. Placed first to lock down spelling-to-sound accuracy before building vocabulary, keeping scope atomic by deferring vowel reduction and voicing to L002.
-
 ### L002 — Stress, Vowel Reduction & Voicing
 - type: skill
 - status: planned
@@ -31,7 +26,7 @@ last_updated: 2026-12-11
 - description: Basic Russian clause structure: neutral word order, negation (не vs. нет), yes/no intonation questions, core question words (кто, что, где, когда́, почему́, как, ско́лько), and high-frequency connectors and time words (и, а, но, и́ли, потому́ что, поэ́тому, сего́дня, вчера́, за́втра; ~35 core words). Placed fifth to build sentence-structure recognition for short readings and disambiguate lookalikes like почему́ vs. потому́ что and сего́дня vs. вчера́.
 
 ## Completed
-- none
+- L001 Cyrillic Audit & Hard/Soft System (2026-12-11)
 
 ## Coarse map
 - Core Words 2: High-Frequency Verbs & Present-Tense Subject Recognition

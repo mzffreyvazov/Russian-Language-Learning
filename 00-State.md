@@ -19,22 +19,21 @@ last_updated: 2026-12-11
 - none
 
 ## Other lessons completed
-- none
+- L001 Cyrillic Audit & Hard/Soft System
 
 ## Next lessons
-1. L001 Cyrillic Audit & Hard/Soft System (skill)
-2. L002 Stress, Vowel Reduction & Voicing (skill)
-3. L003 Noun Gender, Personal Pronouns & Zero-Copula (grammar)
-4. L004 Core Words 1: People, Places & Adjective Agreement (topic)
-5. L005 Basic Sentence Shape: Negation, Questions & Connectors (grammar)
+1. L002 Stress, Vowel Reduction & Voicing (skill)
+2. L003 Noun Gender, Personal Pronouns & Zero-Copula (grammar)
+3. L004 Core Words 1: People, Places & Adjective Agreement (topic)
+4. L005 Basic Sentence Shape: Negation, Questions & Connectors (grammar)
 
 ## Recurring mistakes
 - none
 
 ## Last session
 - date: 2026-12-11
-- summary: Completed onboarding and calibration. Native Azerbaijani (fluent Turkish/English); English explanations; reading and listening focus (intermediate+); prefers atomic lessons. Reads Cyrillic comfortably with minor sound gaps (ц vs ч, щ vs ш) and strong case intuition via Azerbaijani/Turkish (~9/12 core words known). Drafted first 5 atomic familiarization lessons (L001–L005) and coarse map through the familiarization gate into the loop phase.
-- next: Start L001 Cyrillic Audit & Hard/Soft System (say "continue").
+- summary: Completed L001 (Cyrillic Audit & Hard/Soft System); check Q1–7 skipped by user (self-assessed comfortable, Q8 meanings 4/4, mastery left unrated to verify in G001). Added тут vs. вот distinction to L001 and updated Anki card naming/tagging convention to include lesson slugs.
+- next: Start L002 Stress, Vowel Reduction & Voicing.
 
 ## Counters
 - next_lesson: L006

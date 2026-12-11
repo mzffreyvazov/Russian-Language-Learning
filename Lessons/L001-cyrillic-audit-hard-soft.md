@@ -2,10 +2,10 @@
 id: L001
 title: Cyrillic Audit & Hard/Soft System
 type: skill
-status: studied
+status: checked
 mastery: unrated
 created: 2026-12-11
-checked_on:
+checked_on: 2026-12-11
 tags: [lesson]
 ---
 # L001 — Cyrillic Audit & Hard/Soft System
@@ -189,3 +189,7 @@ Listen for hard vs. soft consonants, `ц` vs. `ч`, `ш` vs. `щ`, and `и` soun
 - **`тут` vs. `вот`** *(open-set vocabulary nuance; not a closed-set gap)*:
   - **`тут`** = location ("here", answers *where?*, like Az *burada*). Example: `Тут чай.` = "There is tea here / Tea is here." (Everyday/colloquial; the more formal synonym comes later.)
   - **`вот`** = pointing/presenting particle ("here is / look, here's…", like Az *budur*). Used when pointing something out or handing it over: `Вот борщ.` = "Here is the borscht."
+
+## Check 2026-12-11
+- score: skipped (Q1–7 skipped by user; Q8 meanings 4/4)
+- missed: none (untested on Q1–7; verify in G001)
