@@ -2,7 +2,7 @@
 id: L001
 title: Cyrillic Audit & Hard/Soft System
 type: skill
-status: generated
+status: studied
 mastery: unrated
 created: 2026-12-11
 checked_on:
@@ -145,7 +145,7 @@ Listen for hard vs. soft consonants, `ц` vs. `ч`, `ш` vs. `щ`, and `и` soun
 10. **Sentence read-through:** Read these two sentences aloud and list every **soft** consonant in them: `Э́то мой брат и мать.` / `Тут чай, хлеб и соль.`
 
 ## New vocabulary
-(cards: Vocab/Anki_Imports/L001-cards.txt)
+(cards: Vocab/Anki_Imports/L001-cyrillic-hard-soft-cards.txt)
 
 | Russian | Gender / POS | Meaning | Pronunciation |
 |---|---|---|---|
@@ -184,3 +184,8 @@ Listen for hard vs. soft consonants, `ц` vs. `ч`, `ш` vs. `щ`, and `и` soun
 | `и` | conj | and | `i` |
 | `тут` | adv | here | `TUT` |
 | `вот` | part | here is, there is (pointing) | `VOT` |
+
+## Additions 2026-12-11
+- **`тут` vs. `вот`** *(open-set vocabulary nuance; not a closed-set gap)*:
+  - **`тут`** = location ("here", answers *where?*, like Az *burada*). Example: `Тут чай.` = "There is tea here / Tea is here." (Everyday/colloquial; the more formal synonym comes later.)
+  - **`вот`** = pointing/presenting particle ("here is / look, here's…", like Az *budur*). Used when pointing something out or handing it over: `Вот борщ.` = "Here is the borscht."

@@ -6,7 +6,7 @@ Reference for AGENTS.md and the skills. Read the relevant section before creatin
 
 - Lessons `L001`, readings `R001`, tests `T001`, gates `G001`, mistake patterns `M001`. Zero-padded, never reused.
 - `00-State.md` keeps the next free number of each type under **Counters**.
-- Files: `Lessons/L003-dative-case.md`, `Reading/R002-at-the-market.md`, `Tests/T001-general.md`, `Tests/G001-familiarization.md`, `Logs/2026-11-03-1.md`, `Vocab/Anki_Imports/L003-cards.txt`.
+- Files: `Lessons/L003-dative-case.md`, `Reading/R002-at-the-market.md`, `Tests/T001-general.md`, `Tests/G001-familiarization.md`, `Logs/2026-11-03-1.md`, `Vocab/Anki_Imports/L003-dative-case-cards.txt`.
 - Dates are `YYYY-MM-DD`.
 
 ## 2. Source of truth
@@ -110,7 +110,7 @@ tags: [lesson]
 ## Examples
 ## Drills
 ## New vocabulary
-(cards: Vocab/Anki_Imports/L###-cards.txt)
+(cards: Vocab/Anki_Imports/L###-<short-slug>-cards.txt)
 
 ## Additions YYYY-MM-DD
 (follow-up explanations folding back gaps; flags if gap was in a closed set)

@@ -7,7 +7,7 @@ last_updated: 2026-12-11
 ## Next lessons
 ### L001 — Cyrillic Audit & Hard/Soft System
 - type: skill
-- status: generated
+- status: studied
 - description: Full audit of all 33 Russian letters (complete closed set, including ъ, ь, й, ё), sharpening tricky contrasts (ц vs. ч, щ vs. ш, ы, х, ж). Covers the complete 10-vowel hard/soft pairs (а/я, о/ё, у/ю, ы/и, э/е), the full consonant hard/soft inventory (15 paired consonants, always-hard ж, ш, ц, always-soft ч, щ, й), and the exact roles of ь and ъ. Placed first to lock down spelling-to-sound accuracy before building vocabulary, keeping scope atomic by deferring vowel reduction and voicing to L002.
 
 ### L002 — Stress, Vowel Reduction & Voicing

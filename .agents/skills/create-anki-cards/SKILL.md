@@ -32,7 +32,7 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
    - **`Meaning`:** Clear and concise English translation.
    - **`Pronunciation`:** Latin transliteration with the stressed syllable in CAPS, written as actually pronounced, i.e. with vowel reduction (e.g. `malaKO` for молоко́, `STOL`). Can be left empty if obvious.
    - **`Note`:** Part of speech, grammar hints, irregular forms, root words, or short usage context (e.g. `Noun (m, inanimate)`, `Verb (imperfective; perfective: сде́лать)`, `Noun (plural only)`, `Stress shifts in plural`). Leave empty if not needed.
-3. Write one file per source: `Vocab/Anki_Imports/<source-id>-cards.txt`.
+3. Write one file per source: `Vocab/Anki_Imports/<source-id>-<short-slug>-cards.txt` (e.g. `Vocab/Anki_Imports/L004-core-words-1-cards.txt`), using a short, hyphenated lowercase slug of the lesson/reading/test name.
 4. Format: UTF-8, **tab-separated**, one note per line, no tabs or line breaks inside fields. Start with these header lines:
 
 ```
@@ -44,12 +44,12 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
 ```
 
    Then the data lines: `Front<TAB>Meaning<TAB>Pronunciation<TAB>Note<TAB>Tags`
-5. Tags: space-separated, always include the source ID (e.g. `L004`) and the phase (`familiarization` or `loop`).
+5. Tags: space-separated, always include the source ID (e.g. `L004`), a lesson/source name tag combining ID and short slug (e.g. `L004-core-words-1`, no spaces so Anki keeps it as one filterable tag), and the phase (`familiarization` or `loop`).
 6. Examples:
 
    Russian:
    ```
-   стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate)	L004 familiarization
+   стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate)	L004 L004-core-words-1 familiarization
    ```
 
 7. Show the file content in chat and write the file (auto-write, AGENTS.md §4). Remind the user: import with File → Import in Anki. Re-importing the same file does not duplicate notes, because the first field (`Front`) is used to detect duplicates.
