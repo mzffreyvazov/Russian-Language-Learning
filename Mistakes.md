@@ -1,0 +1,7 @@
+---
+schema_version: 1
+last_updated: 2026-12-11
+---
+# Mistakes
+
+(no patterns yet)

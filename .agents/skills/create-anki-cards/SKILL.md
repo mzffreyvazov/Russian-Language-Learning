@@ -1,0 +1,55 @@
+---
+name: create-anki-cards
+description: Produce Anki import files (tab-separated, note type Language Vocab, deck Russian) for new Russian vocabulary. Used by lessons, readings, tests and gates for every new word, or standalone when the user asks for cards.
+---
+
+# create-anki-cards
+
+Shared card spec. Other skills call this; it can also run standalone for a source ID (e.g. L004) or a word list.
+
+## One-time Anki setup (user)
+
+Create a note type named **`Language Vocab`** with these fields, in this order:
+
+1. `Front`
+2. `Meaning`
+3. `Pronunciation`
+4. `Note`
+
+Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`, and `Note` on the back side. Target decks (here `Russian`) are created automatically on import.
+
+## Instructions for the agent
+
+1. Read `AGENTS.md`. If `Vocab/anki-export.txt` exists, read it so you do not create cards for words the user already has.
+2. Build the list of words to add. Include EVERY new word or expression from the source:
+   - **Full Vocabulary Capture:** Every single new word that appears anywhere in the source (explanations, phonetic examples, sample sentences, drills, checks, or vocabulary lists) that the user does not already have in their known vocabulary / `Vocab/anki-export.txt` MUST be turned into a card. Never omit, sample, or orphan new words.
+   - **`Front`:** The target-language word or phrase.
+     - **Stress:** ALWAYS mark stress with an acute accent on every word of 2+ syllables in `Front` (e.g. `молоко́`). Words with ё already show stress.
+     - **Nouns:** nominative singular, genitive singular, nominative plural, and gender (e.g. `стол, стола́, столы́ (m)`). Mark irregular/missing plurals in `Note`.
+     - **Verbs:** the aspect pair, imperfective / perfective (e.g. `де́лать / сде́лать`); if only one aspect is known so far, give it and say so in `Note`.
+     - **Adjectives:** masculine nominative singular (e.g. `но́вый`).
+     - Useful chunks and fixed expressions are allowed.
+   - **`Meaning`:** Clear and concise English translation.
+   - **`Pronunciation`:** Latin transliteration with the stressed syllable in CAPS, written as actually pronounced, i.e. with vowel reduction (e.g. `malaKO` for молоко́, `STOL`). Can be left empty if obvious.
+   - **`Note`:** Part of speech, grammar hints, irregular forms, root words, or short usage context (e.g. `Noun (m, inanimate)`, `Verb (imperfective; perfective: сде́лать)`, `Noun (plural only)`, `Stress shifts in plural`). Leave empty if not needed.
+3. Write one file per source: `Vocab/Anki_Imports/<source-id>-cards.txt`.
+4. Format: UTF-8, **tab-separated**, one note per line, no tabs or line breaks inside fields. Start with these header lines:
+
+```
+#separator:tab
+#html:true
+#notetype:Language Vocab
+#deck:Russian
+#tags column:5
+```
+
+   Then the data lines: `Front<TAB>Meaning<TAB>Pronunciation<TAB>Note<TAB>Tags`
+5. Tags: space-separated, always include the source ID (e.g. `L004`) and the phase (`familiarization` or `loop`).
+6. Examples:
+
+   Russian:
+   ```
+   стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate)	L004 familiarization
+   ```
+
+7. Show the file content in chat, and include the file in the task's change list (AGENTS.md §4). Remind the user: import with File → Import in Anki. Re-importing the same file does not duplicate notes, because the first field (`Front`) is used to detect duplicates.
