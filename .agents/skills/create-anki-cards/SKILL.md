@@ -31,14 +31,15 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
      - Useful chunks and fixed expressions are allowed.
    - **`Meaning`:** Clear and concise English translation.
    - **`Pronunciation`:** Latin transliteration with the stressed syllable in CAPS, written as actually pronounced, i.e. with vowel reduction (e.g. `malaKO` for молоко́, `STOL`). Can be left empty if obvious.
-   - **`Note`:** Part of speech, explicit breakdown of every form shown in `Front`, and short grammar/phonetic/usage hints:
-     - For nouns with 3 forms: `Noun (m, inanimate) | Forms: nom.sg стол, gen.sg стола́, nom.pl столы́ | <extra hints>`
-     - For uncountable nouns (2 forms): `Noun (m, inanimate) | Forms: nom.sg лук, gen.sg лу́ка (uncountable, no plural) | <extra hints>`
-     - For plural-only nouns (2 forms): `Noun (plural only, animate) | Forms: nom.pl лю́ди, gen.pl люде́й (no singular) | <extra hints>`
-     - For verbs: `Verb | Forms: impf де́лать, pf сде́лать | <extra hints>` (or note if only one aspect is taught so far).
-     - For other parts of speech: `<POS> | <extra hints>`.
+   - **`Note`:** Part of speech, explicit breakdown of every form shown in `Front`, and short grammar/phonetic/usage hints. **Separate each section with `<br>`** (never `|` on one long line, and never literal newlines) so it renders cleanly across multiple lines in Anki (`#html:true`):
+     - For nouns with 3 forms: `Noun (m, inanimate)<br>Forms: nom.sg стол, gen.sg стола́, nom.pl столы́<br><extra hints>` (omit the final `<br><extra hints>` if there are no extra hints).
+     - For uncountable nouns (2 forms): `Noun (m, inanimate)<br>Forms: nom.sg лук, gen.sg лу́ка (uncountable, no plural)<br><extra hints>`
+     - For plural-only nouns (2 forms): `Noun (plural only, animate)<br>Forms: nom.pl лю́ди, gen.pl люде́й (no singular)<br><extra hints>`
+     - For verbs: `Verb<br>Forms: impf де́лать, pf сде́лать<br><extra hints>` (or note if only one aspect is taught so far).
+     - For other parts of speech: `<POS><br><extra hints>`.
+     - If there are multiple distinct hints (e.g., a phonetic rule and a usage contrast), put each on its own `<br>`-separated line.
 3. Write one file per source: `Vocab/Anki_Imports/<source-id>-<short-slug>-cards.txt` (e.g. `Vocab/Anki_Imports/L004-core-words-1-cards.txt`), using a short, hyphenated lowercase slug of the lesson/reading/test name.
-4. Format: UTF-8, **tab-separated**, one note per line, no tabs or line breaks inside fields. Start with these header lines:
+4. Format: UTF-8, **tab-separated**, one note per line, no tabs or literal line breaks inside fields (use `<br>` for line breaks inside `Note` since `#html:true` is enabled). Start with these header lines:
 
 ```
 #separator:tab
@@ -54,7 +55,7 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
 
    Russian:
    ```
-   стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate) | Forms: nom.sg стол, gen.sg стола́, nom.pl столы́	L004 L004-core-words-1 familiarization
+   стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate)<br>Forms: nom.sg стол, gen.sg стола́, nom.pl столы́	L004 L004-core-words-1 familiarization
    ```
 
 7. Show the file content in chat and write the file (auto-write, AGENTS.md §4). Remind the user: import with File → Import in Anki. Re-importing the same file does not duplicate notes, because the first field (`Front`) is used to detect duplicates.

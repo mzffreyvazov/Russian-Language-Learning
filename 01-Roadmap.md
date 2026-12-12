@@ -7,7 +7,7 @@ last_updated: 2026-12-11
 ## Next lessons
 ### L003 — Noun Gender, Personal Pronouns & Zero-Copula
 - type: grammar
-- status: generated
+- status: studied
 - description: Complete closed set of Russian grammatical genders (masculine, feminine, neuter — all ending rules plus -ь and natural-gender patterns), complete closed set of nominative personal pronouns (я, ты, он, она́, оно́, мы, вы, они́), and basic э́то / zero-copula ("X is Y") sentences, paired with ~30 core high-frequency nouns. Placed next because grammatical gender does not exist in Azerbaijani/Turkish and underpins every Russian adjective, pronoun, and case ending.
 
 ### L004 — Core Words 1: People, Places & Adjective Agreement

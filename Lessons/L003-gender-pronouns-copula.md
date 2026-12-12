@@ -2,7 +2,7 @@
 id: L003
 title: Noun Gender, Personal Pronouns & Zero-Copula
 type: grammar
-status: generated
+status: studied
 mastery: unrated
 created: 2026-12-11
 checked_on:

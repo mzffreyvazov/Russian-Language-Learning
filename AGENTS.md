@@ -32,7 +32,7 @@ When the user opens a chat with anything like "continue", "let's go", "next", or
 5. Say in 2-3 lines where things stand and what you are about to do ("L003 is generated but unstudied; picking up at teaching"), then **start it immediately**. The user can redirect. If the user asked for something specific, do that instead.
 6. If the Anki export is needed (readings, gates, tests) and is missing or its `# exported:` date looks stale, ask the user to refresh `Vocab/anki-export.txt` before continuing.
 
-Skills: `start-onboarding`, `learn-lesson`, `extend-roadmap`, `generate-reading`, `create-test`, `gate-test`, `create-anki-cards` (shared by the others), `end-session`.
+Skills: `start-onboarding`, `learn-lesson`, `extend-roadmap`, `generate-reading`, `create-test`, `gate-test`, `create-anki-cards` (shared by the others), `end-session`, `sync-obsidian` (on explicit user request only).
 
 ## 3. Source of truth
 
@@ -71,6 +71,7 @@ Because chats are disposable, **before a chat can end, State must be current.** 
 | `create-test` | Test note, Lesson mastery, Mistakes, card file |
 | `gate-test` | Test note, State (phase, gates, flags), Roadmap, Lesson mastery, Mistakes |
 | `end-session` | Log, State (last session), pending updates |
+| `sync-obsidian` (explicit user request only) | Obsidian vault via MCP: lesson note(s), `Russian Language Learning - MOC` |
 
 ## 5. Rules and thresholds (change numbers only here)
 
@@ -98,5 +99,5 @@ Because chats are disposable, **before a chat can end, State must be current.** 
 - Explanations in the `explanation_language`; examples in Russian.
 - **Stress:** mark the acute accent on every Russian word of 2+ syllables in lessons, readings and cards (except in a drill that tests stress). Nouns: gender always; genitive sg and plural once cases are taught. Verbs: give the aspect pair when known.
 - Keep lessons completable in one sitting; if a topic is too big, propose a split.
-- Do not touch files outside this folder.
+- Do not touch files outside this folder (exception: writing to the user's Obsidian vault via the `obsidian-vault` MCP server when running `sync-obsidian` on the user's explicit request).
 - Practical only: no calendar talk, no motivational filler.
