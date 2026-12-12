@@ -1,0 +1,65 @@
+#separator:tab
+#html:true
+#notetype:Language Vocab
+#deck:Russian Language Learning::L004-core-words-1-cards
+#tags column:5
+челове́к, челове́ка, лю́ди (m)	person, human	ch'i-la-V'EK	Noun (m, animate)<br>Forms: nom.sg челове́к, gen.sg челове́ка, nom.pl лю́ди<br>Suppletive plural лю́ди	L004 L004-core-words-1 familiarization
+же́нщина, же́нщины, же́нщины (f)	woman	ZHEN-sh'i-na	Noun (f, animate)<br>Forms: nom.sg же́нщина, gen.sg же́нщины, nom.pl же́нщины<br>Always-hard ж, always-soft щ; pairs with мужчи́на	L004 L004-core-words-1 familiarization
+ребёнок, ребёнка, де́ти (m)	child	r'i-B'O-nak	Noun (m, animate)<br>Forms: nom.sg ребёнок, gen.sg ребёнка, nom.pl де́ти<br>Suppletive plural де́ти	L004 L004-core-words-1 familiarization
+де́ти, дете́й (pl)	children	D'E-t'i	Noun (plural only, animate)<br>Forms: nom.pl де́ти, gen.pl дете́й<br>Plural of ребёнок	L004 L004-core-words-1 familiarization
+оте́ц, отца́, отцы́ (m)	father	a-T'ETS	Noun (m, animate)<br>Forms: nom.sg оте́ц, gen.sg отца́, nom.pl отцы́<br>Fleeting е in gen.sg and plural; standard pair of па́па	L004 L004-core-words-1 familiarization
+дочь, до́чери, до́чери (f)	daughter	DOCH'	Noun (f, animate)<br>Forms: nom.sg дочь, gen.sg до́чери, nom.pl до́чери<br>Feminine -ь; irregular stem -ер- (like мать)	L004 L004-core-words-1 familiarization
+ба́бушка, ба́бушки, ба́бушки (f)	grandmother	BA-bush-ka	Noun (f, animate)<br>Forms: nom.sg ба́бушка, gen.sg ба́бушки, nom.pl ба́бушки<br>Ending -а → f	L004 L004-core-words-1 familiarization
+де́душка, де́душки, де́душки (m)	grandfather	D'E-dush-ka	Noun (m, animate)<br>Forms: nom.sg де́душка, gen.sg де́душки, nom.pl де́душки<br>Natural gender (-а but masculine! Takes masculine adjectives)	L004 L004-core-words-1 familiarization
+подру́га, подру́ги, подру́ги (f)	female friend	pa-DRU-ga	Noun (f, animate)<br>Forms: nom.sg подру́га, gen.sg подру́ги, nom.pl подру́ги<br>Female pair of друг	L004 L004-core-words-1 familiarization
+сосе́д, сосе́да, сосе́ди (m)	neighbor (male)	sa-S'ET	Noun (m, animate)<br>Forms: nom.sg сосе́д, gen.sg сосе́да, nom.pl сосе́ди<br>Final д devoices to t	L004 L004-core-words-1 familiarization
+кварти́ра, кварти́ры, кварти́ры (f)	apartment, flat	kvar-T'I-ra	Noun (f, inanimate)<br>Forms: nom.sg кварти́ра, gen.sg кварти́ры, nom.pl кварти́ры<br>Ending -а → f	L004 L004-core-words-1 familiarization
+ку́хня, ку́хни, ку́хни (f)	kitchen	KUKH-n'a	Noun (f, inanimate)<br>Forms: nom.sg ку́хня, gen.sg ку́хни, nom.pl ку́хни<br>Ending -я → f	L004 L004-core-words-1 familiarization
+стул, сту́ла, сту́лья (m)	chair	STUL	Noun (m, inanimate)<br>Forms: nom.sg стул, gen.sg сту́ла, nom.pl сту́лья<br>Irregular plural сту́лья	L004 L004-core-words-1 familiarization
+у́лица, у́лицы, у́лицы (f)	street	U-l'i-tsa	Noun (f, inanimate)<br>Forms: nom.sg у́лица, gen.sg у́лицы, nom.pl у́лицы<br>Always-hard ц	L004 L004-core-words-1 familiarization
+магази́н, магази́на, магази́ны (m)	shop, store	ma-ga-Z'IN	Noun (m, inanimate)<br>Forms: nom.sg магази́н, gen.sg магази́на, nom.pl магази́ны<br>Hard consonant → m	L004 L004-core-words-1 familiarization
+парк, па́рка, па́рки (m)	park	PARK	Noun (m, inanimate)<br>Forms: nom.sg парк, gen.sg па́рка, nom.pl па́рки<br>Hard consonant → m	L004 L004-core-words-1 familiarization
+кафе́ (n)	café	ka-FE	Noun (n, inanimate)<br>Forms: indeclinable (always кафе́)<br>Indeclinable loanword → n; hard ф before е	L004 L004-core-words-1 familiarization
+рестора́н, рестора́на, рестора́ны (m)	restaurant	r'is-ta-RAN	Noun (m, inanimate)<br>Forms: nom.sg рестора́н, gen.sg рестора́на, nom.pl рестора́ны<br>Unstressed е → i, о → a	L004 L004-core-words-1 familiarization
+больни́ца, больни́цы, больни́цы (f)	hospital	bal'-N'I-tsa	Noun (f, inanimate)<br>Forms: nom.sg больни́ца, gen.sg больни́цы, nom.pl больни́цы<br>Unstressed о reduces to a	L004 L004-core-words-1 familiarization
+рабо́та, рабо́ты, рабо́ты (f)	work, job	ra-BO-ta	Noun (f, inanimate)<br>Forms: nom.sg рабо́та, gen.sg рабо́ты, nom.pl рабо́ты<br>Ending -а → f	L004 L004-core-words-1 familiarization
+страна́, страны́, стра́ны (f)	country	stra-NA	Noun (f, inanimate)<br>Forms: nom.sg страна́, gen.sg страны́, nom.pl стра́ны<br>Mobile stress in plural	L004 L004-core-words-1 familiarization
+ме́сто, ме́ста, места́ (n)	place, seat	M'E-sta	Noun (n, inanimate)<br>Forms: nom.sg ме́сто, gen.sg ме́ста, nom.pl места́<br>Ending -о → n; stress shifts in plural	L004 L004-core-words-1 familiarization
+большо́й	big, large	bal'-SHOY	Adjective (end-stressed)<br>Forms: m большо́й, f больша́я, n большо́е<br>Unstressed о reduces to a; opposite of ма́ленький	L004 L004-core-words-1 familiarization
+ма́ленький	small, little	MA-l'in'-k'iy	Adjective (7-letter velar stem)<br>Forms: m ма́ленький, f ма́ленькая, n ма́ленькое<br>7-letter rule: -кий instead of -кый; opposite of большо́й	L004 L004-core-words-1 familiarization
+но́вый	new	NO-vyy	Adjective (hard stem)<br>Forms: m но́вый, f но́вая, n но́вое<br>Opposite of ста́рый	L004 L004-core-words-1 familiarization
+ста́рый	old	STA-ryy	Adjective (hard stem)<br>Forms: m ста́рый, f ста́рая, n ста́рое<br>Opposite of но́вый / молодо́й	L004 L004-core-words-1 familiarization
+хоро́ший	good	kha-RO-shyy	Adjective (7-letter + 5-letter sibilant stem)<br>Forms: m хоро́ший, f хоро́шая, n хоро́шее<br>Unstressed neuter -ее after ш; always-hard ш makes и sound like ы	L004 L004-core-words-1 familiarization
+плохо́й	bad	pla-KHOY	Adjective (end-stressed)<br>Forms: m плохо́й, f плоха́я, n плохо́е<br>Opposite of хоро́ший	L004 L004-core-words-1 familiarization
+молодо́й	young	ma-la-DOY	Adjective (end-stressed)<br>Forms: m молодо́й, f молода́я, n молодо́е<br>Both unstressed о reduce to a	L004 L004-core-words-1 familiarization
+краси́вый	beautiful, handsome	kra-S'I-vyy	Adjective (hard stem)<br>Forms: m краси́вый, f краси́вая, n краси́вое	L004 L004-core-words-1 familiarization
+интере́сный	interesting	in-t'i-R'ES-nyy	Adjective (hard stem)<br>Forms: m интере́сный, f интере́сная, n интере́сное	L004 L004-core-words-1 familiarization
+ва́жный	important	VAZH-nyy	Adjective (hard stem)<br>Forms: m ва́жный, f ва́жная, n ва́жное	L004 L004-core-words-1 familiarization
+ру́сский	Russian	RU-sk'iy	Adjective (7-letter velar stem)<br>Forms: m ру́сский, f ру́сская, n ру́сское<br>7-letter rule: -кий instead of -кый	L004 L004-core-words-1 familiarization
+до́брый	kind; good (in greetings)	DOB-ryy	Adjective (hard stem)<br>Forms: m до́брый, f до́брая, n до́брое<br>Used in до́брый день (good afternoon / good day)	L004 L004-core-words-1 familiarization
+горя́чий	hot	ga-R'A-ch'iy	Adjective (7-letter + 5-letter sibilant stem)<br>Forms: m горя́чий, f горя́чая, n горя́чее<br>Unstressed neuter -ее after ч; opposite of холо́дный	L004 L004-core-words-1 familiarization
+холо́дный	cold	kha-LOD-nyy	Adjective (hard stem)<br>Forms: m холо́дный, f холо́дная, n холо́дное<br>Opposite of горя́чий	L004 L004-core-words-1 familiarization
+ти́хий	quiet	T'I-kh'iy	Adjective (7-letter velar stem)<br>Forms: m ти́хий, f ти́хая, n ти́хое<br>7-letter rule: -хий instead of -хый	L004 L004-core-words-1 familiarization
+высо́кий	tall, high	vy-SO-k'iy	Adjective (7-letter velar stem)<br>Forms: m высо́кий, f высо́кая, n высо́кое<br>7-letter rule: -кий instead of -кый	L004 L004-core-words-1 familiarization
+си́ний	dark blue	S'I-n'iy	Adjective (soft stem)<br>Forms: m си́ний, f си́няя, n си́нее<br>Soft-stem endings in all 3 genders	L004 L004-core-words-1 familiarization
+после́дний	last, final	pas-L'ED-n'iy	Adjective (soft stem)<br>Forms: m после́дний, f после́дняя, n после́днее<br>Soft-stem endings in all 3 genders	L004 L004-core-words-1 familiarization
+ма́льчик, ма́льчика, ма́льчики (m)	boy	MAL'-ch'ik	Noun (m, animate)<br>Forms: nom.sg ма́льчик, gen.sg ма́льчика, nom.pl ма́льчики<br>Hard consonant → m	L004 L004-core-words-1 familiarization
+де́вочка, де́вочки, де́вочки (f)	girl (child)	D'E-vach-ka	Noun (f, animate)<br>Forms: nom.sg де́вочка, gen.sg де́вочки, nom.pl де́вочки<br>Ending -а → f	L004 L004-core-words-1 familiarization
+де́вушка, де́вушки, де́вушки (f)	young woman, girlfriend	D'E-vush-ka	Noun (f, animate)<br>Forms: nom.sg де́вушка, gen.sg де́вушки, nom.pl де́вушки<br>Ending -а → f	L004 L004-core-words-1 familiarization
+гость, го́стя, го́сти (m)	guest	GOS'T'	Noun (m, animate)<br>Forms: nom.sg гость, gen.sg го́стя, nom.pl го́сти<br>Masculine -ь noun	L004 L004-core-words-1 familiarization
+хозя́ин, хозя́ина, хозя́ева (m)	host, owner	kha-Z'A-in	Noun (m, animate)<br>Forms: nom.sg хозя́ин, gen.sg хозя́ина, nom.pl хозя́ева<br>Irregular plural хозя́ева	L004 L004-core-words-1 familiarization
+дере́вня, дере́вни, дере́вни (f)	village, countryside	d'i-R'EV-n'a	Noun (f, inanimate)<br>Forms: nom.sg дере́вня, gen.sg дере́вни, nom.pl дере́вни<br>Ending -я → f	L004 L004-core-words-1 familiarization
+пло́щадь, пло́щади, пло́щади (f)	square (city), area	PLO-sh'it'	Noun (f, inanimate)<br>Forms: nom.sg пло́щадь, gen.sg пло́щади, nom.pl пло́щади<br>Feminine -ь noun; final дь devoices to t'	L004 L004-core-words-1 familiarization
+мост, моста́, мосты́ (m)	bridge	MOST	Noun (m, inanimate)<br>Forms: nom.sg мост, gen.sg моста́, nom.pl мосты́<br>Hard consonant → m	L004 L004-core-words-1 familiarization
+доро́га, доро́ги, доро́ги (f)	road, way	da-RO-ga	Noun (f, inanimate)<br>Forms: nom.sg доро́га, gen.sg доро́ги, nom.pl доро́ги<br>Unstressed о reduces to a	L004 L004-core-words-1 familiarization
+ры́нок, ры́нка, ры́нки (m)	market	RY-nak	Noun (m, inanimate)<br>Forms: nom.sg ры́нок, gen.sg ры́нка, nom.pl ры́нки<br>Fleeting о in gen.sg and plural	L004 L004-core-words-1 familiarization
+стена́, стены́, сте́ны (f)	wall	s't'i-NA	Noun (f, inanimate)<br>Forms: nom.sg стена́, gen.sg стены́, nom.pl сте́ны<br>Mobile stress in plural	L004 L004-core-words-1 familiarization
+дли́нный	long	DL'IN-nyy	Adjective (hard stem)<br>Forms: m дли́нный, f дли́нная, n дли́нное<br>Opposite of коро́ткий	L004 L004-core-words-1 familiarization
+коро́ткий	short (length/time)	ka-ROT-k'iy	Adjective (7-letter velar stem)<br>Forms: m коро́ткий, f коро́ткая, n коро́ткое<br>7-letter rule: -кий; opposite of дли́нный	L004 L004-core-words-1 familiarization
+ни́зкий	low, short (height)	N'IS-k'iy	Adjective (7-letter velar stem)<br>Forms: m ни́зкий, f ни́зкая, n ни́зкое<br>Regressive devoicing зк → ск; opposite of высо́кий	L004 L004-core-words-1 familiarization
+гро́мкий	loud	GROM-k'iy	Adjective (7-letter velar stem)<br>Forms: m гро́мкий, f гро́мкая, n гро́мкое<br>7-letter rule: -кий; opposite of ти́хий	L004 L004-core-words-1 familiarization
+тёплый	warm	T'OP-lyy	Adjective (hard stem)<br>Forms: m тёплый, f тёплая, n тёплое	L004 L004-core-words-1 familiarization
+све́жий	fresh	SV'E-zhyy	Adjective (7-letter + 5-letter sibilant stem)<br>Forms: m све́жий, f све́жая, n све́жее<br>Unstressed neuter -ее after ж; always-hard ж makes и sound like ы	L004 L004-core-words-1 familiarization
+дома́шний	home, domestic, homemade	da-MASH-n'iy	Adjective (soft stem)<br>Forms: m дома́шний, f дома́шняя, n дома́шнее<br>Soft-stem endings in all 3 genders	L004 L004-core-words-1 familiarization
+сосе́дний	neighboring, next-door	sa-S'ED-n'iy	Adjective (soft stem)<br>Forms: m сосе́дний, f сосе́дняя, n сосе́днее<br>Soft-stem endings in all 3 genders; derived from сосе́д	L004 L004-core-words-1 familiarization
+сре́дний	middle, average	SR'ED-n'iy	Adjective (soft stem)<br>Forms: m сре́дний, f сре́дняя, n сре́днее<br>Soft-stem endings in all 3 genders	L004 L004-core-words-1 familiarization

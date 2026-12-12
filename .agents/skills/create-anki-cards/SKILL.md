@@ -58,4 +58,4 @@ Card templates render `Front` on the front side, and `Meaning`, `Pronunciation`,
    стол, стола́, столы́ (m)	table	STOL	Noun (m, inanimate)<br>Forms: nom.sg стол, gen.sg стола́, nom.pl столы́	L004 L004-core-words-1 familiarization
    ```
 
-7. Show the file content in chat and write the file (auto-write, AGENTS.md §4). Remind the user: import with File → Import in Anki. Re-importing the same file does not duplicate notes, because the first field (`Front`) is used to detect duplicates.
+7. Write the file (auto-write, AGENTS.md §4) and report the clickable file link and card count in chat. **Do NOT dump the raw TSV content into the chat window** (user preference: they import directly via File → Import in Anki from File Explorer). Remind the user only if needed that re-importing does not duplicate notes because `Front` is the duplicate key.

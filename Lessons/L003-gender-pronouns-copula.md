@@ -2,10 +2,10 @@
 id: L003
 title: Noun Gender, Personal Pronouns & Zero-Copula
 type: grammar
-status: studied
-mastery: unrated
+status: checked
+mastery: solid
 created: 2026-12-11
-checked_on:
+checked_on: 2026-12-12
 tags: [lesson]
 ---
 # L003 — Noun Gender, Personal Pronouns & Zero-Copula
@@ -149,3 +149,7 @@ Listen for unstressed vowel reduction (`она́` = `a-NA`, `оно́` = `a-NO`,
 | `вре́мя` | noun (n) | time | `VR'E-m'a` |
 | `и́мя` | noun (n) | first name | `I-m'a` |
 | `метро́` | noun (n) | metro, subway | `m'i-TRO` |
+
+## Check 2026-12-12
+- score: 18/22 (82%, Q5 skipped)
+- missed: окно́ (n), жизнь/дверь (f -ь nouns), dash-after-pronoun rule
