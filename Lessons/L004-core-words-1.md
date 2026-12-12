@@ -2,10 +2,10 @@
 id: L004
 title: Core Words 1: People, Places & Adjective Agreement
 type: topic
-status: generated
-mastery: unrated
+status: checked
+mastery: shaky
 created: 2026-12-12
-checked_on:
+checked_on: 2026-12-12
 tags: [lesson]
 ---
 
@@ -223,3 +223,7 @@ Read each sentence aloud, watching how the adjective ending matches the noun's g
 | `дома́шний` | home, domestic, homemade | `da-MASH-n'iy` | Adj (soft stem: `дома́шняя, дома́шнее`) |
 | `сосе́дний` | neighboring, next-door | `sa-S'ED-n'iy` | Adj (soft stem: `сосе́дняя, сосе́днее`) |
 | `сре́дний` | middle, average | `SR'ED-n'iy` | Adj (soft stem: `сре́дняя, сре́днее`) |
+
+## Check 2026-12-12
+- score: 5/8
+- missed: до́брый (-ый vs -ий), дома́шняя (soft-stem -яя), ребёнок (sg) / ры́нок (market)

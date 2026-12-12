@@ -5,11 +5,6 @@ last_updated: 2026-12-12
 # Roadmap
 
 ## Next lessons
-### L004 — Core Words 1: People, Places & Adjective Agreement
-- type: topic
-- status: generated
-- description: ~40 high-frequency everyday nouns and descriptive adjectives (people, family, home, city, common opposites), paired with nominative singular adjective gender endings (-ый/-ий/-ой, -ая/-яя, -ое/-ее) for reading recognition. Placed here to start building the ~300-word familiarization core while putting L003's gender system to immediate use.
-
 ### L005 — Basic Sentence Shape: Negation, Questions & Connectors
 - type: grammar
 - status: planned
@@ -34,6 +29,7 @@ last_updated: 2026-12-12
 - L001 Cyrillic Audit & Hard/Soft System (2026-12-11)
 - L002 Stress, Vowel Reduction & Voicing (2026-12-11)
 - L003 Noun Gender, Personal Pronouns & Zero-Copula (2026-12-12)
+- L004 Core Words 1: People, Places & Adjective Agreement (2026-12-12)
 
 ## Coarse map
 - Core Words 5: Numerals (0–100) & Time Expressions
