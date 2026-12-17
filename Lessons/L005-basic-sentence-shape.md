@@ -2,10 +2,10 @@
 id: L005
 title: Basic Sentence Shape: Negation, Questions & Connectors
 type: grammar
-status: generated
-mastery: unrated
+status: checked
+mastery: solid
 created: 2026-12-14
-checked_on:
+checked_on: 2026-12-17
 tags: [lesson]
 ---
 # L005 — Basic Sentence Shape: Negation, Questions & Connectors
@@ -185,3 +185,7 @@ Listen for unstressed `не` (`n'i-...`), regressive devoicing in `вчера́`
 | `о́чень` | adv | very | `O-ch'in'` | `ч` always soft |
 | `коне́чно` | adv/parenth | of course | `ka-N'ESH-na` | `чн` pronounced `шн` |
 | `мо́жет быть` | parenth | maybe, perhaps | `MO-zhet byt'` | Fixed expression |
+
+## Check 2026-12-17
+- score: 7/8
+- missed: како́е (neuter sg) vs. каки́е (pl) in Q4a

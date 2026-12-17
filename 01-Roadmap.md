@@ -1,18 +1,13 @@
 ---
 schema_version: 1
-last_updated: 2026-12-14
+last_updated: 2026-12-17
 ---
 # Roadmap
 
 ## Next lessons
-### L005 — Basic Sentence Shape: Negation, Questions & Connectors
-- type: grammar
-- status: generated
-- description: Basic Russian clause structure: neutral word order, negation (не vs. нет), yes/no intonation questions, core question words (кто, что, где, когда́, почему́, как, ско́лько), and high-frequency connectors and time words (и, а, но, и́ли, потому́ что, поэ́тому, сего́дня, вчера́, за́втра; ~35 core words). Placed fifth to build sentence-structure recognition for short readings and disambiguate lookalikes like почему́ vs. потому́ что and сего́дня vs. вчера́.
-
 ### L006 — Core Words 2: High-Frequency Verbs & Present-Tense Subject Recognition
 - type: topic
-- status: planned
+- status: generated
 - description: ~35 essential Russian infinitives (e.g. быть, знать, жи́ть, рабо́тать, чита́ть, говори́ть, люби́ть, хоте́ть, мочь, ви́деть, идти́) paired with a reading-recognition overview of present-tense subject endings (-ю/-у, -ешь/-ишь, -ет/-ит, -ем/-им, -ете/-ите, -ут/-ют/-ат/-ят). Full 1st/2nd conjugation production and consonant mutations stay in the loop phase. Placed next so you can recognize subjects and actions in short texts.
 
 ### L007 — Core Words 3: Possessives, Demonstratives & Plurals Overview
@@ -30,6 +25,7 @@ last_updated: 2026-12-14
 - L002 Stress, Vowel Reduction & Voicing (2026-12-11)
 - L003 Noun Gender, Personal Pronouns & Zero-Copula (2026-12-12)
 - L004 Core Words 1: People, Places & Adjective Agreement (2026-12-12)
+- L005 Basic Sentence Shape: Negation, Questions & Connectors (2026-12-17)
 
 ## Coarse map
 - Core Words 5: Numerals (0–100) & Time Expressions

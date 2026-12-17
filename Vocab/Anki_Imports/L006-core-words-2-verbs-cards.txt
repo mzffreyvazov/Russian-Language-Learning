@@ -1,0 +1,40 @@
+#separator:tab
+#html:true
+#notetype:Language Vocab
+#deck:Russian Language Learning::L006-core-words-2-verbs-cards
+#tags column:5
+быть	to be	BYT'	Verb<br>Forms: impf быть (no direct pf; future бу́ду)<br>Zero-copula in present; есть = "there is"	L006 L006-core-words-2-verbs familiarization
+име́ть	to have	i-M'ET'	Verb<br>Forms: impf име́ть (no common pf in basic sense)<br>1st conj: име́ю, име́ешь, име́ют; used mostly in formal/abstract phrases	L006 L006-core-words-2-verbs familiarization
+жить / прожи́ть	to live	ZHYT'	Verb<br>Forms: impf жить, pf прожи́ть<br>1st conj: живу́, живёшь, живу́т	L006 L006-core-words-2-verbs familiarization
+знать / узна́ть	to know / find out	ZNAT'	Verb<br>Forms: impf знать, pf узна́ть<br>1st conj: зна́ю, зна́ешь, зна́ют	L006 L006-core-words-2-verbs familiarization
+понима́ть / поня́ть	to understand	pa-n'i-MAT'	Verb<br>Forms: impf понима́ть, pf поня́ть<br>1st conj: понима́ю, понима́ешь, понима́ют	L006 L006-core-words-2-verbs familiarization
+ду́мать / поду́мать	to think	DU-mat'	Verb<br>Forms: impf ду́мать, pf поду́мать<br>1st conj: ду́маю, ду́маешь, ду́мают	L006 L006-core-words-2-verbs familiarization
+по́мнить / запо́мнить	to remember	POM-n'it'	Verb<br>Forms: impf по́мнить, pf запо́мнить<br>2nd conj: по́мню, по́мнишь, по́мнят	L006 L006-core-words-2-verbs familiarization
+говори́ть / сказа́ть	to speak, say, tell	ga-va-R'IT'	Verb<br>Forms: impf говори́ть, pf сказа́ть (suppletive pair)<br>2nd conj: говорю́, говори́шь, говоря́т	L006 L006-core-words-2-verbs familiarization
+спра́шивать / спроси́ть	to ask	SPRA-shy-vat'	Verb<br>Forms: impf спра́шивать, pf спроси́ть<br>1st conj: спра́шиваю, спра́шиваешь, спра́шивают	L006 L006-core-words-2-verbs familiarization
+отвеча́ть / отве́тить	to answer	at-v'i-CH'AT'	Verb<br>Forms: impf отвеча́ть, pf отве́тить<br>1st conj: отвеча́ю, отвеча́ешь, отвеча́ют	L006 L006-core-words-2-verbs familiarization
+ви́деть / уви́деть	to see	V'I-d'it'	Verb<br>Forms: impf ви́деть, pf уви́деть<br>2nd conj: ви́жу, ви́дишь, ви́дят	L006 L006-core-words-2-verbs familiarization
+смотре́ть / посмотре́ть	to look, watch	smat-R'ET'	Verb<br>Forms: impf смотре́ть, pf посмотре́ть<br>2nd conj: смотрю́, смо́тришь, смо́трят	L006 L006-core-words-2-verbs familiarization
+слу́шать / послу́шать	to listen	SLU-shat'	Verb<br>Forms: impf слу́шать, pf послу́шать<br>1st conj: слу́шаю, слу́шаешь, слу́шают	L006 L006-core-words-2-verbs familiarization
+де́лать / сде́лать	to do, make	D'E-lat'	Verb<br>Forms: impf де́лать, pf сде́лать<br>1st conj: де́лаю, де́лаешь, де́лают	L006 L006-core-words-2-verbs familiarization
+рабо́тать / порабо́тать	to work	ra-BO-tat'	Verb<br>Forms: impf рабо́тать, pf порабо́тать<br>1st conj: рабо́таю, рабо́таешь, рабо́тают	L006 L006-core-words-2-verbs familiarization
+учи́ться / научи́ться	to study, learn	u-CH'I-tsa	Verb (reflexive)<br>Forms: impf учи́ться, pf научи́ться<br>2nd conj: учу́сь, у́чишься, у́чатся (-ться/-тся pronounced -ца)	L006 L006-core-words-2-verbs familiarization
+чита́ть / прочита́ть	to read	ch'i-TAT'	Verb<br>Forms: impf чита́ть, pf прочита́ть<br>1st conj: чита́ю, чита́ешь, чита́ют	L006 L006-core-words-2-verbs familiarization
+писа́ть / написа́ть	to write	p'i-SAT'	Verb<br>Forms: impf писа́ть, pf написа́ть<br>1st conj: пишу́, пи́шешь, пи́шут	L006 L006-core-words-2-verbs familiarization
+покупа́ть / купи́ть	to buy	pa-ku-PAT'	Verb<br>Forms: impf покупа́ть, pf купи́ть<br>1st conj: покупа́ю, покупа́ешь, покупа́ют	L006 L006-core-words-2-verbs familiarization
+гото́вить / пригото́вить	to prepare, cook	ga-TO-v'it'	Verb<br>Forms: impf гото́вить, pf пригото́вить<br>2nd conj: гото́влю, гото́вишь, гото́вят	L006 L006-core-words-2-verbs familiarization
+есть / съесть	to eat	YES'T'	Verb<br>Forms: impf есть, pf съесть<br>Irregular: ем, ешь, ест, еди́м, еди́те, едя́т (separating ъ in съесть)	L006 L006-core-words-2-verbs familiarization
+пить / вы́пить	to drink	P'IT'	Verb<br>Forms: impf пить, pf вы́пить<br>1st conj: пью, пьёшь, пьют (separating ь adds [y] glide)	L006 L006-core-words-2-verbs familiarization
+спать / поспа́ть	to sleep	SPAT'	Verb<br>Forms: impf спать, pf поспа́ть<br>2nd conj: сплю, спишь, спят	L006 L006-core-words-2-verbs familiarization
+люби́ть / полюби́ть	to love, like	l'u-B'IT'	Verb<br>Forms: impf люби́ть, pf полюби́ть<br>2nd conj: люблю́, лю́бишь, лю́бят	L006 L006-core-words-2-verbs familiarization
+нра́виться / понра́виться	to please, be liked	NRA-v'i-tsa	Verb (reflexive)<br>Forms: impf нра́виться, pf понра́виться<br>2nd conj: нра́вится, нра́вятся	L006 L006-core-words-2-verbs familiarization
+хоте́ть / захоте́ть	to want	kha-T'ET'	Verb<br>Forms: impf хоте́ть, pf захоте́ть<br>Mixed conj: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т	L006 L006-core-words-2-verbs familiarization
+мочь / смочь	to be able to, can	MOCH'	Verb<br>Forms: impf мочь, pf смочь<br>1st conj: могу́, мо́жешь, мо́гут (-чь infinitive)	L006 L006-core-words-2-verbs familiarization
+ждать / подожда́ть	to wait	ZHDAT'	Verb<br>Forms: impf ждать, pf подожда́ть<br>1st conj: жду, ждёшь, ждут	L006 L006-core-words-2-verbs familiarization
+идти́ / пойти́	to go on foot (one direction)	i-T'I	Verb<br>Forms: impf идти́, pf пойти́<br>1st conj: иду́, идёшь, иду́т (silent д in идти́; -ти infinitive)	L006 L006-core-words-2-verbs familiarization
+ходи́ть / пойти́	to go on foot (habitual / round-trip)	kha-D'IT'	Verb<br>Forms: impf ходи́ть, pf пойти́<br>2nd conj: хожу́, хо́дишь, хо́дят	L006 L006-core-words-2-verbs familiarization
+е́хать / пое́хать	to go by vehicle (one direction)	YE-khat'	Verb<br>Forms: impf е́хать, pf пое́хать<br>1st conj: е́ду, е́дешь, е́дут	L006 L006-core-words-2-verbs familiarization
+дава́ть / дать	to give	da-VAT'	Verb<br>Forms: impf дава́ть, pf дать<br>1st conj: даю́, даёшь, даю́т	L006 L006-core-words-2-verbs familiarization
+брать / взять	to take	BRAT'	Verb<br>Forms: impf брать, pf взять (suppletive pair)<br>1st conj: беру́, берёшь, беру́т	L006 L006-core-words-2-verbs familiarization
+открыва́ть / откры́ть	to open	at-kry-VAT'	Verb<br>Forms: impf открыва́ть, pf откры́ть<br>1st conj: открыва́ю, открыва́ешь, открыва́ют	L006 L006-core-words-2-verbs familiarization
+закрыва́ть / закры́ть	to close	za-kry-VAT'	Verb<br>Forms: impf закрыва́ть, pf закры́ть<br>1st conj: закрыва́ю, закрыва́ешь, закрыва́ют	L006 L006-core-words-2-verbs familiarization
