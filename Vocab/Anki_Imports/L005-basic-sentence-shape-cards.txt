@@ -1,0 +1,42 @@
+#separator:tab
+#html:true
+#notetype:Language Vocab
+#deck:Russian Language Learning::L005-basic-sentence-shape-cards
+#tags column:5
+да	yes	DA	Particle<br>Opposite of нет	L005 L005-basic-sentence-shape familiarization
+нет	no; there is no	N'ET	Particle<br>1. Standalone "no" (opposite of да)<br>2. Impersonal "there is no" (triggers Genitive on the noun)	L005 L005-basic-sentence-shape familiarization
+не	not	n'i	Particle<br>Placed directly before the word it negates; unstressed	L005 L005-basic-sentence-shape familiarization
+ли	whether (question particle)	l'i	Particle<br>Placed after the questioned word in formal yes/no or indirect questions	L005 L005-basic-sentence-shape familiarization
+кто	who	KTO	Interrogative pronoun<br>Always grammatically masculine	L005 L005-basic-sentence-shape familiarization
+где	where (location)	GD'E	Interrogative adverb<br>Static place (contrast куда́ = where to)	L005 L005-basic-sentence-shape familiarization
+куда́	where to (direction)	ku-DA	Interrogative adverb<br>Motion toward (contrast где = where)	L005 L005-basic-sentence-shape familiarization
+отку́да	where from	at-KU-da	Interrogative adverb<br>Origin ("from where")	L005 L005-basic-sentence-shape familiarization
+когда́	when	kag-DA	Interrogative adverb<br>Unstressed о reduces to a	L005 L005-basic-sentence-shape familiarization
+почему́	why (reason)	pa-ch'i-MU	Interrogative adverb<br>Asks for cause; answered with потому́ что	L005 L005-basic-sentence-shape familiarization
+заче́м	what for, why (purpose)	za-CH'EM	Interrogative adverb<br>Asks for goal or intention (contrast почему́ = reason)	L005 L005-basic-sentence-shape familiarization
+как	how	KAK	Interrogative adverb	L005 L005-basic-sentence-shape familiarization
+како́й	what kind of, which	ka-KOY	Interrogative pronoun/adjective<br>Forms: кака́я (f), како́е (n), каки́е (pl)	L005 L005-basic-sentence-shape familiarization
+ско́лько	how much, how many	SKOL'-ka	Interrogative adverb/pronoun	L005 L005-basic-sentence-shape familiarization
+а	and, whereas, but	A	Conjunction<br>Contrastive "and/whereas" or topic shift (contrast но = contradiction)	L005 L005-basic-sentence-shape familiarization
+но	but	NO	Conjunction<br>Contradiction or exception (contrast а = comparison/shift)	L005 L005-basic-sentence-shape familiarization
+и́ли	or	I-l'i	Conjunction	L005 L005-basic-sentence-shape familiarization
+потому́ что	because	pa-ta-MU shta	Conjunction<br>чт in что pronounced шт; contrast почему́ (why)	L005 L005-basic-sentence-shape familiarization
+поэ́тому	therefore, so	pa-E-ta-mu	Adverb / conjunction<br>Introduces a result	L005 L005-basic-sentence-shape familiarization
+то́же	also, too	TO-zhe	Adverb<br>Always-hard ж	L005 L005-basic-sentence-shape familiarization
+уже́	already	u-ZHE	Adverb<br>Always-hard ж	L005 L005-basic-sentence-shape familiarization
+ещё	still; more, else	yi-SH'O	Adverb<br>Unstressed е reduces to yi; always-soft щ	L005 L005-basic-sentence-shape familiarization
+вчера́	yesterday	fch'i-RA	Adverb<br>Regressive devoicing: вч → фч	L005 L005-basic-sentence-shape familiarization
+за́втра	tomorrow	ZAF-tra	Adverb<br>Regressive devoicing: вт → фт	L005 L005-basic-sentence-shape familiarization
+сейча́с	now, right now	s'iy-CH'AS	Adverb	L005 L005-basic-sentence-shape familiarization
+пото́м	then, later	pa-TOM	Adverb<br>Unstressed о reduces to a	L005 L005-basic-sentence-shape familiarization
+ра́но	early	RA-na	Adverb	L005 L005-basic-sentence-shape familiarization
+по́здно	late	POZ-na	Adverb<br>Silent д in здн cluster	L005 L005-basic-sentence-shape familiarization
+всегда́	always	fs'ig-DA	Adverb<br>Regressive devoicing: вс → фс	L005 L005-basic-sentence-shape familiarization
+иногда́	sometimes	i-nag-DA	Adverb<br>Unstressed о reduces to a	L005 L005-basic-sentence-shape familiarization
+никогда́	never	n'i-kag-DA	Adverb<br>Used with не (Russian double negation)	L005 L005-basic-sentence-shape familiarization
+здесь	here	ZD'ES'	Adverb<br>Neutral/written synonym of тут	L005 L005-basic-sentence-shape familiarization
+там	there	TAM	Adverb	L005 L005-basic-sentence-shape familiarization
+до́ма	at home	DO-ma	Adverb<br>Contrast with noun дом (house, home)	L005 L005-basic-sentence-shape familiarization
+о́чень	very	O-ch'in'	Adverb<br>Always-soft ч	L005 L005-basic-sentence-shape familiarization
+коне́чно	of course	ka-N'ESH-na	Adverb / parenthetical<br>чн pronounced шн	L005 L005-basic-sentence-shape familiarization
+мо́жет быть	maybe, perhaps	MO-zhet byt'	Parenthetical expression	L005 L005-basic-sentence-shape familiarization
